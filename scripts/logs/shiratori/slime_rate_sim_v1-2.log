@@ -1,0 +1,17 @@
+slime_rate_sim_v1.py  2026-11-27 21:45:26  PyBaMM 26.6.2.0  pybamm_multichem 15.0.0
+引数 --scan-contact 0 80 150 --out-dir scripts/logs/shiratori
+電池 Shiratori2025_Slime
+正極  厚さ 55.4 um、負極  厚さ 36.7 um、電解質の層  厚さ 9.0 um
+負極の c_max 23376 mol/m3（0.5C の実測 179.0 mAh/g から）、粒の大きさ 8.0 um
+電解質  塩 5000 mol/m3（仮置き）、Li の拡散係数 1.85e-11 m2/s、伝導率 0.25 S/m、輸率 0.605（[S] 表 1 の D から）
+1C の電流 1.348 mA（[S] の 175 mAh/g を 1C と置く）
+接触抵抗 0.0 Ohm
+
+  接触抵抗を変えたときの容量 [mAh/g]
+                 0.5C       1C       3C       5C
+       0 Ohm    176.4    174.1    164.6    155.1
+      80 Ohm    176.4    174.0    164.4    151.5
+     150 Ohm    176.4    174.0    159.7      0.1
+          実測    179.0    175.9    167.6    151.1
+保存 scripts/logs/shiratori/slime_rate_sim_v1-2.csv
+保存 scripts/logs/shiratori/slime_rate_sim_v1-2.log

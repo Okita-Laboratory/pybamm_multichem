@@ -1,0 +1,15 @@
+extract_shiratori2025_v1.py
+入力 papers/shiratori2025.pdf（10 ページの絵）、パネル a-1
+枠 左 107、右 688、上 76、下 418（幅 581、高さ 342 画素）
+軸（枠の内側の目盛りから較正）  横 0 から 200 mAh/g（11 本）、縦 1.4 から 3 V（17 本のうち 6 本を使った）。横の当てはめの残り 0.165 mAh/g
+
+  orange  点 425、容量 179.0 mAh/g まで、中点の中央 2.354 V、開き 中央 0.048 V（拾った列 放電 491、充電 439）
+  green   点 443、容量 175.9 mAh/g まで、中点の中央 2.354 V、開き 中央 0.076 V（拾った列 放電 473、充電 485）
+  blue    点 483、容量 167.6 mAh/g まで、中点の中央 2.361 V、開き 中央 0.172 V（拾った列 放電 484、充電 489）
+  purple  点 436、容量 151.1 mAh/g まで、中点の中央 2.368 V、開き 中央 0.270 V（拾った列 放電 440、充電 442）
+
+保存 runs_shira/shiratori2025_fig6a_orange_v1-1.csv
+保存 runs_shira/shiratori2025_fig6a_green_v1-1.csv
+保存 runs_shira/shiratori2025_fig6a_blue_v1-1.csv
+保存 runs_shira/shiratori2025_fig6a_purple_v1-1.csv
+保存 runs_shira/fig_shiratori2025_dig_v1-1.png
