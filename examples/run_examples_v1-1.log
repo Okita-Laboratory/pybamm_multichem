@@ -1,0 +1,20 @@
+run_examples_v1.py  PyBaMM 26.10.0.0  pybamm_multichem 1.0.0
+Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=X0(無し))
+  1C、接触率 1.00  容量 9.4875 uAh/cm2
+  1C、接触率 0.80  容量 7.5791 uAh/cm2
+  L2  N 0  gamma 1.000000  容量 9.4875 uAh/cm2
+  L2  N 100  gamma 0.994926  容量 9.4391 uAh/cm2
+  L2  N 200  gamma 0.989879  容量 9.3909 uAh/cm2
+Cell(Appiah2023_AlGraphite; core; elyte=E2(多成分の希薄溶液) salt=S3(化学量数ごとの湧き出し) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し))
+  電池 c、1C  容量 105.95 mAh/g
+  止まった（期待どおり）: パラメータの組 Appiah2023_AlGraphite はこの七つ組の値を持たない: 口 elyte の E1（二成分の濃厚溶液。この組が値を持つのは E2）
+Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し))
+  0.2C  容量 102.66 mAh/g
+  M1  N 0  容量 101.99 mAh/g
+  M1  N 500  容量 92.92 mAh/g
+Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=H2(界面のはがれ + 粒界の割れ))
+  H2  サイクル 1  活物質 1.0000  放電 171.48 mAh/g
+  H2  サイクル 2  活物質 0.9959  放電 170.64 mAh/g
+Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI))
+  X1  サイクル 1  放電 0.002269 A.h  在庫の損失 0.0378 %
+  X1  サイクル 2  放電 0.001349 A.h  在庫の損失 0.0665 %

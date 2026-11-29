@@ -1,0 +1,44 @@
+manual_examples_v1.py  2026-11-28 23:57:41  PyBaMM 26.6.2.0  pybamm_multichem 31.0.0
+
+[例 1] 土台ごとに書いている閉じ方
+  core        elyte:E1,E2  salt:S1,S2,S3  anode:N2  phases:F1,F2  geom:G1  thermo:T1  side:D1,M1,R1,X0  temp:K0
+  thinfilm    elyte:E3  salt:S1  anode:N2  phases:F1  geom:G2  thermo:T1  side:L1,L2,X0  temp:K0
+  pybamm_dfn  elyte:E1  salt:S1  anode:N1,N2  phases:F1  geom:G1  thermo:T1  side:H1,H2,H3,X0,X1,X2  temp:K0,K1,K2
+
+[例 2] 薄膜型の全固体電池（論文の七つ組）と、口 X を L2 に替えた劣化
+  Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+  1C、接触率 1.00  容量 9.4875 uAh/cm2  止まった理由 event: V
+  1C、接触率 0.80  容量 7.5791 uAh/cm2  止まった理由 event: V
+  L2  N 0  gamma 1.000000  減り 0.00509 %/サイクル  容量 9.4875 uAh/cm2
+  L2  N 100  gamma 0.994926  減り 0.00509 %/サイクル  容量 9.4391 uAh/cm2
+  L2  N 200  gamma 0.989879  減り 0.00509 %/サイクル  容量 9.3909 uAh/cm2
+
+[例 3] アルミニウムイオン電池（E2 / S3）と、組めない七つ組
+  電池 c、1C  容量 105.95 mAh/g
+  止まった: パラメータの組 Appiah2023_AlGraphite はこの七つ組の値を持たない: 口 elyte の E1（二成分の濃厚溶液。この組が値を持つのは E2）
+  止まった: パラメータの組 Appiah2023_AlGraphite はこの七つ組の値を持たない: 口 side の M1（活物質の席の減り。この組が値を持つのは R1、X0）
+
+[例 4] 有機正極 PQ（口 X は D1）
+  0.5C  容量 175.7 mAh/g（電圧は V_cell）
+  D1  N 0  残る割合 1.0000  容量 175.7 mAh/g
+  D1  N 9  残る割合 0.2970  容量 52.1 mAh/g
+  D1  N 49  残る割合 0.1650  容量 28.9 mAh/g
+  実測に合わせて決めた値（FITTED）
+    直列の抵抗 R_ext = 0.0877 Ohm m2（[B] 図 1 の充電と放電の開き 0.229 V）
+    溶け出しの式 D1 の a = 0.835 （[B] 図 1 の単量体の 50 サイクルの容量）
+    溶け出しの式 D1 の k = 0.205 1/サイクル（[B] 図 1 の単量体の 50 サイクルの容量）
+
+[例 5] スライム電池（土台 pybamm_dfn、simulate で PyBaMM の手順を回す）
+  0.5C  容量 176.4 mAh/g（Li4Ti5O12 の重さあたり）
+  5C  容量 155.1 mAh/g（Li4Ti5O12 の重さあたり）
+
+[例 6] 被覆を入れた全固体電池（口 X は H3、手順は wu:<上限の電圧>:<C レート>）
+  H3  サイクル 1  活物質の割合 1.00000  放電 118.9 mAh/g
+  H3  サイクル 2  活物質の割合 0.99974  放電 118.8 mAh/g
+  H3  サイクル 3  活物質の割合 0.99958  放電 118.8 mAh/g
+  止まった理由 None
+
+[例 7] 新しい電極反応を足す（口 S）
+  Na_metal_example の口 S は S1
+  止まった: 反応 bad_example の電荷が合わない（電子 1 個あたり 2.0）
+保存 examples/manual_examples_v1-1.log

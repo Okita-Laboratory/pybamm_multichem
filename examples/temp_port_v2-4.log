@@ -1,0 +1,14 @@
+pybamm_multichem 2.0.0, cycles 30
+stop as expected (K0 に温度を指定): 口 K が K0 のときは温度を指定しない（temperature_k=253.15）。温度を変えるなら K1 か K2
+stop as expected (K1 に温度を指定しない): 口 K が K1 のときは temperature_k（周囲の温度 [K]）が要る
+stop as expected (K2 に温度を指定しない): 口 K が K2 のときは temperature_k（周囲の温度 [K]）が要る
+stop as expected (thinfilm に K1): 土台 thinfilm はこの七つ組を組めない: 口 temp の K1（等温（指定した温度）。この土台が書いているのは K0）
+T_amb  -20.0 C K1: 30/30 cycles, capacity 2.530 -> 2.479 Ah, T_max -20.0 C, plating 0.0736 Ah, 41 s, event: C-rate cut-off [experiment]
+T_amb  -20.0 C K2: 30/30 cycles, capacity 4.806 -> 4.741 Ah, T_max 6.4 C, plating 0.0704 Ah, 58 s, event: C-rate cut-off [experiment]
+T_amb  -10.0 C K1: 30/30 cycles, capacity 4.477 -> 4.432 Ah, T_max -10.0 C, plating 0.0448 Ah, 21 s, event: C-rate cut-off [experiment]
+T_amb  -10.0 C K2: 30/30 cycles, capacity 4.863 -> 4.832 Ah, T_max 12.6 C, plating 0.0361 Ah, 52 s, event: C-rate cut-off [experiment]
+T_amb    4.0 C K1: 30/30 cycles, capacity 4.781 -> 4.763 Ah, T_max 4.0 C, plating 0.0228 Ah, 19 s, event: C-rate cut-off [experiment]
+T_amb    4.0 C K2: 30/30 cycles, capacity 4.923 -> 4.910 Ah, T_max 22.1 C, plating 0.0206 Ah, 51 s, event: C-rate cut-off [experiment]
+T_amb   24.0 C K1: 30/30 cycles, capacity 4.932 -> 4.925 Ah, T_max 24.0 C, plating 0.0166 Ah, 17 s, event: C-rate cut-off [experiment]
+T_amb   24.0 C K2: 30/30 cycles, capacity 4.979 -> 4.972 Ah, T_max 37.0 C, plating 0.0161 Ah, 51 s, event: C-rate cut-off [experiment]
+saved temp_port_v2-4.csv
