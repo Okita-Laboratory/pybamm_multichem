@@ -1,0 +1,14 @@
+li_ladder_sim_v1.py  2026-11-26 23:46:24  PyBaMM 26.6.2.0  pybamm_multichem 6.0.0
+引数 --out-dir runs_li
+共通の条件  OKane2022、SPMe、0.5C 充電、定電圧 C/20 まで、1C 放電、500 サイクル
+SEI only (25 C)              減り 0.00240 %/サイクル  N80 9296  SEI 0.0228 A.h  析出 なし A.h  負極 LAM なし %（26 秒）
+    Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
++ Li plating                 減り 0.00305 %/サイクル  N80 7306  SEI 0.0228 A.h  析出 0.0185 A.h  負極 LAM なし %（123 秒）
+    Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X2(SEI + 析出 + 応力による活物質の損失) temp=K0(等温（基準の温度）))
++ loss of active material    減り 0.00240 %/サイクル  N80 9315  SEI 0.0221 A.h  析出 0.0189 A.h  負極 LAM 0.74 %（178 秒）
+    Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X2(SEI + 析出 + 応力による活物質の損失) temp=K0(等温（基準の温度）))
+same equations at 0 C        減り 0.01681 %/サイクル  N80 1328  SEI 0.0092 A.h  析出 0.1560 A.h  負極 LAM 6.34 %（160 秒）
+    Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X2(SEI + 析出 + 応力による活物質の損失) temp=K1(等温（指定した温度）))
+保存 runs_li/li_ladder_sim_v1-2.csv
+保存 runs_li/li_ladder_sim_v1-2_detail.csv
+保存 runs_li/li_ladder_sim_v1-2.log
