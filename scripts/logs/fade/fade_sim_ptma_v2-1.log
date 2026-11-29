@@ -1,0 +1,39 @@
+fade_compare_sim_v2.py  2026-11-29 03:36:19  PyBaMM 26.6.2.0  pybamm_multichem 34.0.0
+引数 --group ptma --out-dir scripts/logs/fade
+[0] AI_20_2_1 (predict, 4.11 mg/cm2, 1C)  シミュレータ 0.01864 %/サイクル  実測 0.01519  （N 46 から 132、96.4165 から 94.8828 mAh/g、53 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[1] AI_20_1_3 (predict, 4.03 mg/cm2, 1C)  シミュレータ 0.01862 %/サイクル  実測 0.01592  （N 46 から 108、96.4158 から 95.3093 mAh/g、33 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[2] AI_21_1_1 (predict, 4.38 mg/cm2, 1C)  シミュレータ 0.01864 %/サイクル  実測 0.02055  （N 46 から 179、96.4144 から 94.0531 mAh/g、31 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[3] AI_21_2_2 (predict, 4.05 mg/cm2, 1C)  シミュレータ 0.01864 %/サイクル  実測 0.04160  （N 11 から 141、97.0468 から 94.7233 mAh/g、32 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[4] AI_22_1_4 (predict, 4.20 mg/cm2, 1C)  シミュレータ 0.01865 %/サイクル  実測 0.01798  （N 46 から 159、96.4165 から 94.4054 mAh/g、31 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[5] AI_29_C_1_1 (predict, 9.65 mg/cm2, 1C)  シミュレータ 0.01866 %/サイクル  実測 -0.05347  （N 46 から 80、96.3579 から 95.7484 mAh/g、33 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[6] AI_29_C_1_2 (predict, 9.39 mg/cm2, 1C)  シミュレータ 0.01863 %/サイクル  実測 -0.05194  （N 46 から 82、96.3615 から 95.7174 mAh/g、31 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[7] AI_36_1_12 (predict, 3.66 mg/cm2, 1C)  シミュレータ 0.01866 %/サイクル  実測 0.01699  （N 46 から 121、96.419 から 95.0789 mAh/g、30 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[8] AI_36_1_13 (predict, 3.92 mg/cm2, 1C)  シミュレータ 0.01865 %/サイクル  実測 0.01963  （N 46 から 121、96.4182 から 95.0789 mAh/g、30 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[9] AI_37_1_4 (predict, 4.23 mg/cm2, 0.99C)  シミュレータ 0.01864 %/サイクル  実測 0.02905  （N 46 から 261、96.4237 から 92.6364 mAh/g、30 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[10] AI_37_1_5 (predict, 4.03 mg/cm2, 1C)  シミュレータ 0.01866 %/サイクル  実測 0.01514  （N 46 から 153、96.4178 から 94.5115 mAh/g、30 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[11] AI_38_1_1 (predict, 4.28 mg/cm2, 1C)  シミュレータ 0.01865 %/サイクル  実測 0.02445  （N 46 から 184、96.4163 から 93.9658 mAh/g、30 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[12] AI_38_1_2 (predict, 4.15 mg/cm2, 1C)  シミュレータ 0.01865 %/サイクル  実測 0.02158  （N 46 から 429、96.4171 から 89.7705 mAh/g、29 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[13] AI_40_C_1_6 (predict, 8.65 mg/cm2, 0.89C)  シミュレータ 0.01863 %/サイクル  実測 0.03229  （N 70 から 811、96.0424 から 83.6546 mAh/g、29 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[14] AI_40_C_1_7 (predict, 8.34 mg/cm2, 0.9C)  シミュレータ 0.01863 %/サイクル  実測 0.03084  （N 70 から 273、96.0365 から 92.4723 mAh/g、30 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[15] AI_40_C_1_15 (calib, 8.56 mg/cm2, 0.895C)  シミュレータ 0.01864 %/サイクル  実測 0.01831  （N 70 から 957、96.0392 から 81.4046 mAh/g、28 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+[16] AI_40_C_1_17 (predict, 8.18 mg/cm2, 0.89C)  シミュレータ 0.01863 %/サイクル  実測 0.02086  （N 70 から 822、96.0481 から 83.488 mAh/g、29 秒）
+    Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=M1(活物質の席の減り) temp=K0(等温（基準の温度）))
+保存 scripts/logs/fade/fade_sim_ptma_v2-1.csv
+保存 scripts/logs/fade/fade_sim_ptma_v2-1_detail.csv
+保存 scripts/logs/fade/fade_sim_ptma_v2-1.log

@@ -1,0 +1,2 @@
+group,condition,f_sim_pct,measured_pct,n_a,n_b,q_a,q_b,unit,cap_first,seconds
+naion,CV cutoff C/20,0.03551813684655736,,1,1500,0.0022688739644699213,0.0013321207371601276,A.h,,1210.2

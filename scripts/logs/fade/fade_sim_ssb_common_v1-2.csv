@@ -1,0 +1,3 @@
+group,condition,f_sim_pct,measured_pct,n_a,n_b,q_a,q_b,unit,cap_first,seconds
+ssb_common,PC match1C (H2),0.3237271766527883,,1,40,1.0,0.8819758458552752,active mass fraction,25.920454586722066,4.4
+ssb_common,SC match1C (H1),0.009425172583210628,,1,40,1.0,0.9966040594169198,active mass fraction,36.88080722384278,4.3

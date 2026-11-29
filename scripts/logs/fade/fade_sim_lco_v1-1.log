@@ -1,0 +1,19 @@
+fade_compare_sim_v1.py  2026-11-26 22:12:42  PyBaMM 26.6.2.0  pybamm_multichem 5.0.0
+引数 --group lco --out-dir runs_fade
+[0] upper 4.20 V  シミュレータ 0.00512 %/サイクル  実測 0.00509  （N 0 から 20、9.48747 から 9.47777 uAh/cm2、2 秒）
+    Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=L2(接触率の減り（抜ける深さ + 相転移）) temp=K0(等温（基準の温度）))
+[1] upper 4.25 V  シミュレータ 0.00544 %/サイクル  実測 0.00509  （N 0 から 20、9.48747 から 9.47715 uAh/cm2、2 秒）
+    Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=L2(接触率の減り（抜ける深さ + 相転移）) temp=K0(等温（基準の温度）))
+[2] upper 4.30 V  シミュレータ 0.00579 %/サイクル  実測 0.00857  （N 0 から 20、9.48747 から 9.47649 uAh/cm2、2 秒）
+    Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=L2(接触率の減り（抜ける深さ + 相転移）) temp=K0(等温（基準の温度）))
+[3] upper 4.35 V  シミュレータ 0.00609 %/サイクル  実測 0.00761  （N 0 から 20、9.48747 から 9.47592 uAh/cm2、2 秒）
+    Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=L2(接触率の減り（抜ける深さ + 相転移）) temp=K0(等温（基準の温度）))
+[4] upper 4.40 V  シミュレータ 0.00641 %/サイクル  実測 0.01231  （N 0 から 20、9.48747 から 9.47531 uAh/cm2、2 秒）
+    Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=L2(接触率の減り（抜ける深さ + 相転移）) temp=K0(等温（基準の温度）))
+[5] upper 4.45 V  シミュレータ 0.01339 %/サイクル  実測 0.02483  （N 0 から 20、9.48747 から 9.46208 uAh/cm2、2 秒）
+    Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=L2(接触率の減り（抜ける深さ + 相転移）) temp=K0(等温（基準の温度）))
+[6] upper 4.50 V  シミュレータ 0.04524 %/サイクル  実測 0.04499  （N 0 から 20、9.48747 から 9.40198 uAh/cm2、2 秒）
+    Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=L2(接触率の減り（抜ける深さ + 相転移）) temp=K0(等温（基準の温度）))
+保存 runs_fade/fade_sim_lco_v1-1.csv
+保存 runs_fade/fade_sim_lco_v1-1_detail.csv
+保存 runs_fade/fade_sim_lco_v1-1.log

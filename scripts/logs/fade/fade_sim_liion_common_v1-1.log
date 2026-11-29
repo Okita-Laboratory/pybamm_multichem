@@ -1,0 +1,7 @@
+fade_compare_sim_v1.py  2026-11-26 22:17:08  PyBaMM 26.6.2.0  pybamm_multichem 5.0.0
+引数 --group liion_common --out-dir runs_fade
+[0] solvent D x1  シミュレータ 0.00271 %/サイクル  実測 なし  （N 1 から 500、4.4633 から 4.40326 A.h、15 秒）
+    Cell(PyBaMM_LithiumIon_Mohtat2020; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
+保存 runs_fade/fade_sim_liion_common_v1-1.csv
+保存 runs_fade/fade_sim_liion_common_v1-1_detail.csv
+保存 runs_fade/fade_sim_liion_common_v1-1.log

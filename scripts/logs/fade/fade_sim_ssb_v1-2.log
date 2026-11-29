@@ -1,0 +1,13 @@
+fade_compare_sim_v1.py  2026-11-26 22:22:55  PyBaMM 26.6.2.0  pybamm_multichem 5.0.0
+引数 --group ssb --out-dir runs_fade
+[0] PC lowV (H2)  シミュレータ 1.17191 %/サイクル  実測 1.19485  （N 1 から 40、1 から 0.6356 active mass fraction、5 秒）
+    Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=H2(界面のはがれ + 粒界の割れ) temp=K0(等温（基準の温度）))
+[1] PC highV (H2)  シミュレータ 1.49716 %/サイクル  実測 1.16815  （N 1 から 40、1 から 0.56108 active mass fraction、5 秒）
+    Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=H2(界面のはがれ + 粒界の割れ) temp=K0(等温（基準の温度）))
+[2] SC lowV (H1)  シミュレータ 0.24556 %/サイクル  実測 0.18632  （N 1 から 40、1 から 0.908928 active mass fraction、5 秒）
+    Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=H1(混ぜた正極の界面のはがれ) temp=K0(等温（基準の温度）))
+[3] SC highV (H1)  シミュレータ 0.17526 %/サイクル  実測 0.24425  （N 1 から 40、1 から 0.934695 active mass fraction、5 秒）
+    Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=H1(混ぜた正極の界面のはがれ) temp=K0(等温（基準の温度）))
+保存 runs_fade/fade_sim_ssb_v1-2.csv
+保存 runs_fade/fade_sim_ssb_v1-2_detail.csv
+保存 runs_fade/fade_sim_ssb_v1-2.log

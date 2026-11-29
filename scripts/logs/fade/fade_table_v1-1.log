@@ -1,0 +1,15 @@
+fade_table_v1.py
+入力 runs_fade/fade_sim_lco_v1-1.csv runs_fade/fade_sim_liion_common_v1-1.csv runs_fade/fade_sim_liion_v1-1.csv runs_fade/fade_sim_ptma_v1-1.csv runs_fade/fade_sim_ssb_common_v1-2.csv runs_fade/fade_sim_ssb_v1-2.csv
+
+(1) 論文の条件  1 サイクルあたりの減り [%/サイクル]
+  battery                              n    sim min    sim med    sim max      N80 |   meas min   meas med   meas max
+  Li-ion NMC/graphite (Mohtat2020)     5    0.00062    0.00322    0.01216     6938 |         なし         なし         なし
+  Dual-ion PTMA                       17    0.01860    0.01863    0.01865     1198 |    0.01514    0.02055    0.04160
+  Thin-film LiCoO2                     7    0.00512    0.00609    0.04524     3664 |    0.00509    0.00857    0.04499
+  Solid-state NCM811 composite         4    0.17526    0.70873    1.49716       31 |    0.18632    0.70620    1.19485
+
+(2) 共通の条件（25 度、充電 1C、放電 1C、定電圧なし）
+  liion     論文の条件 0.00322  共通の条件 0.00271  比 0.84  1 サイクル目の容量の比 0.93
+  naion     （論文の条件か共通の条件の行が無い）
+  ssb_pc    論文の条件 1.17191  共通の条件 0.32373  比 0.28  1 サイクル目の容量の比 0.15
+  ssb_sc    論文の条件 0.24556  共通の条件 0.00943  比 0.04  1 サイクル目の容量の比 0.20

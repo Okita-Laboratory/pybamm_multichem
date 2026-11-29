@@ -1,0 +1,9 @@
+fade_compare_sim_v1.py  2026-11-26 22:23:16  PyBaMM 26.6.2.0  pybamm_multichem 5.0.0
+引数 --group ssb_common --out-dir runs_fade
+[0] PC match1C (H2)  シミュレータ 0.32373 %/サイクル  実測 なし  （N 1 から 40、1 から 0.881976 active mass fraction、4 秒）
+    Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=H2(界面のはがれ + 粒界の割れ) temp=K0(等温（基準の温度）))
+[1] SC match1C (H1)  シミュレータ 0.00943 %/サイクル  実測 なし  （N 1 から 40、1 から 0.996604 active mass fraction、4 秒）
+    Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=H1(混ぜた正極の界面のはがれ) temp=K0(等温（基準の温度）))
+保存 runs_fade/fade_sim_ssb_common_v1-2.csv
+保存 runs_fade/fade_sim_ssb_common_v1-2_detail.csv
+保存 runs_fade/fade_sim_ssb_common_v1-2.log

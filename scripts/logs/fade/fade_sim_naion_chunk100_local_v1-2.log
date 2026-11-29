@@ -1,0 +1,7 @@
+fade_compare_sim_v1.py  2026-11-27 00:14:14  PyBaMM 26.6.2.0  pybamm_multichem 6.0.0
+引数 --group naion --only 0 --chunk 100 --out-dir runs_fade
+[0] CV cutoff C/20  シミュレータ 0.03552 %/サイクル  実測 なし  （N 1 から 1500、0.00226887 から 0.00133212 A.h、1096 秒）
+    Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
+保存 runs_fade/fade_sim_naion_v1-2.csv
+保存 runs_fade/fade_sim_naion_v1-2_detail.csv
+保存 runs_fade/fade_sim_naion_v1-2.log

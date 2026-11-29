@@ -1,0 +1,15 @@
+fade_compare_sim_v1.py  2026-11-26 22:15:34  PyBaMM 26.6.2.0  pybamm_multichem 5.0.0
+引数 --group liion --out-dir runs_fade
+[0] solvent D x0.1  シミュレータ 0.00062 %/サイクル  実測 なし  （N 1 から 500、4.81385 から 4.79889 A.h、18 秒）
+    Cell(PyBaMM_LithiumIon_Mohtat2020; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
+[1] solvent D x0.3  シミュレータ 0.00144 %/サイクル  実測 なし  （N 1 から 500、4.81377 から 4.77926 A.h、18 秒）
+    Cell(PyBaMM_LithiumIon_Mohtat2020; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
+[2] solvent D x1  シミュレータ 0.00322 %/サイクル  実測 なし  （N 1 から 500、4.81351 から 4.73688 A.h、19 秒）
+    Cell(PyBaMM_LithiumIon_Mohtat2020; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
+[3] solvent D x3  シミュレータ 0.00621 %/サイクル  実測 なし  （N 1 から 500、4.81278 から 4.66598 A.h、19 秒）
+    Cell(PyBaMM_LithiumIon_Mohtat2020; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
+[4] solvent D x10  シミュレータ 0.01216 %/サイクル  実測 なし  （N 1 から 500、4.81036 から 4.52707 A.h、18 秒）
+    Cell(PyBaMM_LithiumIon_Mohtat2020; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X1(溶媒律速の SEI) temp=K0(等温（基準の温度）))
+保存 runs_fade/fade_sim_liion_v1-1.csv
+保存 runs_fade/fade_sim_liion_v1-1_detail.csv
+保存 runs_fade/fade_sim_liion_v1-1.log
