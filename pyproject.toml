@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pybamm_multichem"
+version = "34.0.0"
+description = "Conservation-law core and seven replaceable slots for discharge and degradation of diverse batteries on PyBaMM"
+requires-python = ">=3.9"
+dependencies = ["pybamm==26.6.2", "numpy", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pybamm_multichem = ["data/*.csv", "data/innocenti2023/*"]
