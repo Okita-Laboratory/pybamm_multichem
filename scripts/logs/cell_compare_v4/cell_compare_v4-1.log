@@ -1,1 +1,6 @@
-
+cell_compare_v4.py  2026-11-29 00:56:02  PyBaMM 26.6.2.0  pybamm_multichem 33.0.0
+引数 --systems dual_ptma_innocenti --modes half --rates 0.1 5 --out-dir scripts/logs/cell_compare_v4
+dual_ptma_innocenti half 0.1C  容量 102.74 mAh/g = 0.3877 mAh/cm2、平均電圧 3.621 V、372.1 Wh/kg、電流 11.10 mA/g = 0.0419 mA/cm2（16 秒）  scripts/logs/cell_compare_v4/cell_dual_ptma_innocenti_half_0p1C_v4-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti half 5C  容量 98.83 mAh/g = 0.3730 mAh/cm2、平均電圧 3.568 V、352.6 Wh/kg、電流 555.00 mA/g = 2.0946 mA/cm2（15 秒）  scripts/logs/cell_compare_v4/cell_dual_ptma_innocenti_half_5C_v4-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
