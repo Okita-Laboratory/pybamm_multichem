@@ -1,0 +1,20 @@
+cell_compare_v3.py  2026-11-26 22:06:57  PyBaMM 26.6.2.0  pybamm_multichem 3.0.0
+引数 --systems nvpf_chayambuka --out-dir runs_cc262
+nvpf_chayambuka half 0.1C  容量 100.19 mAh/g = 1.2023 mAh/cm2、平均電圧 3.829 V、383.7 Wh/kg、電流 6.92 mA/g = 0.0830 mA/cm2（1 秒）  runs_cc262/cell_nvpf_chayambuka_half_0p1C_v3-1.csv
+    半電池の対極の値を Xu2019 の Li 金属から足した: Exchange-current density for lithium metal electrode [A.m-2]、Lithium metal partial molar volume [m3.mol-1]
+    注意: 対極の交換電流密度は Li 金属の関数で、Na 金属の値ではない
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nvpf_chayambuka half 5C  容量 56.81 mAh/g = 0.6818 mAh/cm2、平均電圧 3.537 V、200.9 Wh/kg、電流 345.83 mA/g = 4.1500 mA/cm2（1 秒）  runs_cc262/cell_nvpf_chayambuka_half_5C_v3-1.csv
+    半電池の対極の値を Xu2019 の Li 金属から足した: Exchange-current density for lithium metal electrode [A.m-2]、Lithium metal partial molar volume [m3.mol-1]
+    注意: 対極の交換電流密度は Li 金属の関数で、Na 金属の値ではない
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nvpf_chayambuka full 0.1C  容量 90.19 mAh/g = 1.0823 mAh/cm2、平均電圧 3.577 V、322.6 Wh/kg、電流 6.92 mA/g = 0.0830 mA/cm2（0 秒）  runs_cc262/cell_nvpf_chayambuka_full_0p1C_v3-1.csv
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nvpf_chayambuka full 5C  容量 28.17 mAh/g = 0.3381 mAh/cm2、平均電圧 3.231 V、91.0 Wh/kg、電流 345.83 mA/g = 4.1500 mA/cm2（0 秒）  runs_cc262/cell_nvpf_chayambuka_full_5C_v3-1.csv
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+
+表の行（(a) 半電池の 0.1C、5C の残り、(b) 論文どおりの電池の 0.1C、5C の残り）

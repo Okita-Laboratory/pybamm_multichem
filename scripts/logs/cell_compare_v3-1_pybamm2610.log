@@ -1,0 +1,99 @@
+cell_compare_v3.py  2026-11-26 21:47:24  PyBaMM 26.10.1.1  pybamm_multichem 3.0.0
+引数 --registry data/param_registry_v35-1.csv --innocenti-dir data/innocenti2023 --out-dir runs_cc
+nmc811_okane half 0.1C  容量 256.27 mAh/g = 6.1455 mAh/cm2、平均電圧 3.820 V、979.0 Wh/kg、電流 20.30 mA/g = 0.4869 mA/cm2（0 秒）  runs_cc/cell_nmc811_okane_half_0p1C_v3-1.csv
+    半電池の対極の値を Xu2019 の Li 金属から足した: Exchange-current density for lithium metal electrode [A.m-2]
+    正極の活物質の重さ = eps_AM 0.6650 x 厚さ 75.60 um x 面積 0.1027 m2 x 4770 kg/m3 = 24.6282 g
+    計算 Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nmc811_okane half 5C  容量 145.36 mAh/g = 3.4857 mAh/cm2、平均電圧 3.391 V、492.9 Wh/kg、電流 1015.10 mA/g = 24.3427 mA/cm2（0 秒）  runs_cc/cell_nmc811_okane_half_5C_v3-1.csv
+    半電池の対極の値を Xu2019 の Li 金属から足した: Exchange-current density for lithium metal electrode [A.m-2]
+    正極の活物質の重さ = eps_AM 0.6650 x 厚さ 75.60 um x 面積 0.1027 m2 x 4770 kg/m3 = 24.6282 g
+    計算 Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nmc811_okane full 0.1C  容量 205.32 mAh/g = 4.9237 mAh/cm2、平均電圧 3.695 V、758.6 Wh/kg、電流 20.30 mA/g = 0.4869 mA/cm2（1 秒）  runs_cc/cell_nmc811_okane_full_0p1C_v3-1.csv
+    正極の活物質の重さ = eps_AM 0.6650 x 厚さ 75.60 um x 面積 0.1027 m2 x 4770 kg/m3 = 24.6282 g
+    計算 Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nmc811_okane full 5C  容量 17.42 mAh/g = 0.4177 mAh/cm2、平均電圧 3.303 V、57.5 Wh/kg、電流 1015.10 mA/g = 24.3427 mA/cm2（0 秒）  runs_cc/cell_nmc811_okane_full_5C_v3-1.csv
+    正極の活物質の重さ = eps_AM 0.6650 x 厚さ 75.60 um x 面積 0.1027 m2 x 4770 kg/m3 = 24.6282 g
+    計算 Cell(PyBaMM_LithiumIon_OKane2022; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nvpf_chayambuka half 0.1C  容量 98.17 mAh/g = 1.1781 mAh/cm2、平均電圧 3.833 V、376.3 Wh/kg、電流 6.92 mA/g = 0.0830 mA/cm2（0 秒）  runs_cc/cell_nvpf_chayambuka_half_0p1C_v3-1.csv
+    半電池の対極の値を Xu2019 の Li 金属から足した: Exchange-current density for lithium metal electrode [A.m-2]、Lithium metal partial molar volume [m3.mol-1]
+    注意: 対極の交換電流密度は Li 金属の関数で、Na 金属の値ではない
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nvpf_chayambuka half 5C  容量 27.69 mAh/g = 0.3323 mAh/cm2、平均電圧 3.550 V、98.3 Wh/kg、電流 345.83 mA/g = 4.1500 mA/cm2（0 秒）  runs_cc/cell_nvpf_chayambuka_half_5C_v3-1.csv
+    半電池の対極の値を Xu2019 の Li 金属から足した: Exchange-current density for lithium metal electrode [A.m-2]、Lithium metal partial molar volume [m3.mol-1]
+    注意: 対極の交換電流密度は Li 金属の関数で、Na 金属の値ではない
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nvpf_chayambuka full 0.1C  容量 90.19 mAh/g = 1.0822 mAh/cm2、平均電圧 3.572 V、322.1 Wh/kg、電流 6.92 mA/g = 0.0830 mA/cm2（0 秒）  runs_cc/cell_nvpf_chayambuka_full_0p1C_v3-1.csv
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+nvpf_chayambuka full 5C  容量 14.69 mAh/g = 0.1763 mAh/cm2、平均電圧 3.364 V、49.4 Wh/kg、電流 345.83 mA/g = 4.1500 mA/cm2（0 秒）  runs_cc/cell_nvpf_chayambuka_full_5C_v3-1.csv
+    正極の活物質の重さ = 12 mg/cm2 x 2.540 cm2 = 30.480 mg（パラメータ集の値からは 30.399 mg）
+    計算 Cell(Chayambuka2022_Nilugal2025_NaIon; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N1(挿入の粒子) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_pc half 0.1C  容量 190.08 mAh/g = 2.0139 mAh/cm2、平均電圧 3.753 V、713.3 Wh/kg、電流 20.00 mA/g = 0.2119 mA/cm2（1 秒）  runs_cc/cell_ncm811_conforto_pc_half_0p1C_v3-1.csv
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 0.1C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_pc half 5C  容量 12.36 mAh/g = 0.1310 mAh/cm2、平均電圧 2.825 V、34.9 Wh/kg、電流 1000.00 mA/g = 10.5947 mA/cm2（1 秒）  runs_cc/cell_ncm811_conforto_pc_half_5C_v3-1.csv
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 5C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_pc full 0.1C  容量 190.08 mAh/g = 2.0139 mAh/cm2、平均電圧 3.753 V、713.3 Wh/kg、電流 20.00 mA/g = 0.2119 mA/cm2（0 秒）  runs_cc/cell_ncm811_conforto_pc_full_0p1C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 0.1C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_pc full 5C  容量 12.36 mAh/g = 0.1310 mAh/cm2、平均電圧 2.825 V、34.9 Wh/kg、電流 1000.00 mA/g = 10.5947 mA/cm2（0 秒）  runs_cc/cell_ncm811_conforto_pc_full_5C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 5C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_sc half 0.1C  容量 196.75 mAh/g = 2.0845 mAh/cm2、平均電圧 3.764 V、740.7 Wh/kg、電流 20.00 mA/g = 0.2119 mA/cm2（0 秒）  runs_cc/cell_ncm811_conforto_sc_half_0p1C_v3-1.csv
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 0.1C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_sc half 5C  容量 15.30 mAh/g = 0.1621 mAh/cm2、平均電圧 2.811 V、43.0 Wh/kg、電流 1000.00 mA/g = 10.5947 mA/cm2（1 秒）  runs_cc/cell_ncm811_conforto_sc_half_5C_v3-1.csv
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 5C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_sc full 0.1C  容量 196.75 mAh/g = 2.0845 mAh/cm2、平均電圧 3.764 V、740.7 Wh/kg、電流 20.00 mA/g = 0.2119 mA/cm2（0 秒）  runs_cc/cell_ncm811_conforto_sc_full_0p1C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 0.1C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+ncm811_conforto_sc full 5C  容量 15.30 mAh/g = 0.1621 mAh/cm2、平均電圧 2.811 V、43.0 Wh/kg、電流 1000.00 mA/g = 10.5947 mA/cm2（0 秒）  runs_cc/cell_ncm811_conforto_sc_full_5C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    手順 Charge at 0.1C until 4.25 V / Hold at 4.25 V until C/100 / Discharge at 5C until 2.6 V
+    計算 Cell(Conforto2021_CompositeSSB; pybamm_dfn; elyte=E1(二成分の濃厚溶液) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+al_graphite_appiah half 0.1C  容量 107.16 mAh/g = 0.2446 mAh/cm2、平均電圧 1.843 V、197.6 Wh/kg、電流 12.00 mA/g = 0.0274 mA/cm2（23 秒）  runs_cc/cell_al_graphite_appiah_half_0p1C_v3-1.csv
+    計算 Cell(Appiah2023_AlGraphite; core; elyte=E2(多成分の希薄溶液) salt=S3(化学量数ごとの湧き出し) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+al_graphite_appiah half 5C  容量 105.76 mAh/g = 0.2414 mAh/cm2、平均電圧 1.742 V、184.2 Wh/kg、電流 600.00 mA/g = 1.3697 mA/cm2（22 秒）  runs_cc/cell_al_graphite_appiah_half_5C_v3-1.csv
+    計算 Cell(Appiah2023_AlGraphite; core; elyte=E2(多成分の希薄溶液) salt=S3(化学量数ごとの湧き出し) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+al_graphite_appiah full 0.1C  容量 107.16 mAh/g = 0.2446 mAh/cm2、平均電圧 1.843 V、197.6 Wh/kg、電流 12.00 mA/g = 0.0274 mA/cm2（25 秒）  runs_cc/cell_al_graphite_appiah_full_0p1C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Appiah2023_AlGraphite; core; elyte=E2(多成分の希薄溶液) salt=S3(化学量数ごとの湧き出し) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+al_graphite_appiah full 5C  容量 105.76 mAh/g = 0.2414 mAh/cm2、平均電圧 1.742 V、184.2 Wh/kg、電流 600.00 mA/g = 1.3697 mA/cm2（22 秒）  runs_cc/cell_al_graphite_appiah_full_5C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Appiah2023_AlGraphite; core; elyte=E2(多成分の希薄溶液) salt=S3(化学量数ごとの湧き出し) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti half 0.1C  容量 102.74 mAh/g = 0.3877 mAh/cm2、平均電圧 3.621 V、372.1 Wh/kg、電流 11.10 mA/g = 0.0419 mA/cm2（14 秒）  runs_cc/cell_dual_ptma_innocenti_half_0p1C_v3-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti half 5C  容量 98.83 mAh/g = 0.3730 mAh/cm2、平均電圧 3.568 V、352.6 Wh/kg、電流 555.00 mA/g = 2.0946 mA/cm2（13 秒）  runs_cc/cell_dual_ptma_innocenti_half_5C_v3-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti full 0.1C  容量 102.74 mAh/g = 0.3877 mAh/cm2、平均電圧 3.621 V、372.1 Wh/kg、電流 11.10 mA/g = 0.0419 mA/cm2（14 秒）  runs_cc/cell_dual_ptma_innocenti_full_0p1C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti full 5C  容量 98.83 mAh/g = 0.3730 mAh/cm2、平均電圧 3.568 V、352.6 Wh/kg、電流 555.00 mA/g = 2.0946 mA/cm2（13 秒）  runs_cc/cell_dual_ptma_innocenti_full_5C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+lco_tianqi half 0.1C  容量 130.75 mAh/g = 0.0095 mAh/cm2、平均電圧 3.974 V、519.6 Wh/kg、電流 13.69 mA/g = 0.0010 mA/cm2（1 秒）  runs_cc/cell_lco_tianqi_half_0p1C_v3-1.csv
+    計算 Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+lco_tianqi half 5C  容量 126.92 mAh/g = 0.0093 mAh/cm2、平均電圧 3.948 V、501.1 Wh/kg、電流 684.62 mA/g = 0.0500 mA/cm2（1 秒）  runs_cc/cell_lco_tianqi_half_5C_v3-1.csv
+    計算 Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+lco_tianqi full 0.1C  容量 130.75 mAh/g = 0.0095 mAh/cm2、平均電圧 3.974 V、519.6 Wh/kg、電流 13.69 mA/g = 0.0010 mA/cm2（1 秒）  runs_cc/cell_lco_tianqi_full_0p1C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+lco_tianqi full 5C  容量 126.92 mAh/g = 0.0093 mAh/cm2、平均電圧 3.948 V、501.1 Wh/kg、電流 684.62 mA/g = 0.0500 mA/cm2（1 秒）  runs_cc/cell_lco_tianqi_full_5C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(TianQi2017_ThinFilmLCO; thinfilm; elyte=E3(単一イオンの導体) salt=S1(揺り椅子) anode=N2(金属（境界条件）) phases=F1(一相) geom=G2(平板) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+
+表の行（(a) 半電池の 0.1C、5C の残り、(b) 論文どおりの電池の 0.1C、5C の残り）
+  Lithium-ion NMC811 [OKane2022]                     256.3 mAh/g  3.820 V   979 Wh/kg   57 %    4.9237 mAh/cm2    8 %
+  Sodium-ion NVPF [Chayambuka2022]                    98.2 mAh/g  3.833 V   376 Wh/kg   28 %    1.0822 mAh/cm2   16 %
+  Solid-state NCM811 polycrystal [Conforto2021]      190.1 mAh/g  3.753 V   713 Wh/kg    7 %    2.0139 mAh/cm2    7 %
+  Solid-state NCM811 single crystal [Conforto2021]   196.8 mAh/g  3.764 V   741 Wh/kg    8 %    2.0845 mAh/cm2    8 %
+  Aluminium-ion graphite [Appiah2023]                107.2 mAh/g  1.843 V   198 Wh/kg   99 %    0.2446 mAh/cm2   99 %
+  Dual-ion PTMA [Innocenti2023]                      102.7 mAh/g  3.621 V   372 Wh/kg   96 %    0.3877 mAh/cm2   96 %
+  Thin-film solid-state LiCoO2 [TianQi2017]          130.7 mAh/g  3.974 V   520 Wh/kg   97 %    0.0095 mAh/cm2   97 %

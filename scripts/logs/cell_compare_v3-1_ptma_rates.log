@@ -1,0 +1,22 @@
+cell_compare_v3.py  2026-11-27 00:37:47  PyBaMM 26.6.2.0  pybamm_multichem 6.0.0
+引数 --systems dual_ptma_innocenti --rates 0.2 0.5 1 2 --registry data/param_registry_v35-1.csv --innocenti-dir data/innocenti2023 --out-dir runs_ptma_rates
+dual_ptma_innocenti half 0.2C  容量 102.66 mAh/g = 0.3874 mAh/cm2、平均電圧 3.620 V、371.6 Wh/kg、電流 22.20 mA/g = 0.0838 mA/cm2（19 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_half_0p2C_v3-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti half 0.5C  容量 102.41 mAh/g = 0.3865 mAh/cm2、平均電圧 3.617 V、370.4 Wh/kg、電流 55.50 mA/g = 0.2095 mA/cm2（19 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_half_0p5C_v3-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti half 1C  容量 102.01 mAh/g = 0.3850 mAh/cm2、平均電圧 3.611 V、368.4 Wh/kg、電流 111.00 mA/g = 0.4189 mA/cm2（18 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_half_1C_v3-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti half 2C  容量 101.21 mAh/g = 0.3820 mAh/cm2、平均電圧 3.601 V、364.4 Wh/kg、電流 222.00 mA/g = 0.8378 mA/cm2（17 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_half_2C_v3-1.csv
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti full 0.2C  容量 102.66 mAh/g = 0.3874 mAh/cm2、平均電圧 3.620 V、371.6 Wh/kg、電流 22.20 mA/g = 0.0838 mA/cm2（20 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_full_0p2C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti full 0.5C  容量 102.41 mAh/g = 0.3865 mAh/cm2、平均電圧 3.617 V、370.4 Wh/kg、電流 55.50 mA/g = 0.2095 mA/cm2（19 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_full_0p5C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti full 1C  容量 102.01 mAh/g = 0.3850 mAh/cm2、平均電圧 3.611 V、368.4 Wh/kg、電流 111.00 mA/g = 0.4189 mA/cm2（21 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_full_1C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
+dual_ptma_innocenti full 2C  容量 101.21 mAh/g = 0.3820 mAh/cm2、平均電圧 3.601 V、364.4 Wh/kg、電流 222.00 mA/g = 0.8378 mA/cm2（18 秒）  runs_ptma_rates/cell_dual_ptma_innocenti_full_2C_v3-1.csv
+    論文の電池が金属を相手にした電池なので、full も half と同じ計算
+    計算 Cell(Innocenti2023_PTMA; core; elyte=E1(二成分の濃厚溶液) salt=S2(陰イオンの挿入) anode=N2(金属（境界条件）) phases=F1(一相) geom=G1(球) thermo=T1(固溶体と開回路電位) side=X0(無し) temp=K0(等温（基準の温度）))
