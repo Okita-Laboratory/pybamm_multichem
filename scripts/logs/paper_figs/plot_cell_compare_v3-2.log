@@ -1,0 +1,105 @@
+plot_cell_compare_v3.py
+計算 runs/cell_compare
+C レート 0.1, 0.2, 0.5, 1, 2, 5
+
+図 (a) 正極の物質の比較（半電池、正極の活物質の重さあたり）
+  電池                              C      電流 mA/g     容量 mAh/g     平均電圧V     エネ Wh/kg      電力 W/kg
+  nmc811_okane                  0.1         20.3        256.3     3.820          979         77.6
+  nmc811_okane                  0.2         40.6        253.7     3.809        966.4        154.7
+  nmc811_okane                  0.5        101.5          246     3.777        929.2        383.4
+  nmc811_okane                    1          203        233.3     3.725        868.8        756.2
+  nmc811_okane                    2          406        207.8     3.629        754.2         1474
+  nmc811_okane                    5         1015        145.4     3.391        492.9         3442
+  nmc811_okane               (a4) 0.1C に対する割合 100.0、99.0、96.0、91.0、81.1、56.7 %
+  nvpf_chayambuka               0.1         6.92        100.2     3.829        383.7         26.5
+  nvpf_chayambuka               0.2        13.83        100.2     3.799        380.5         52.5
+  nvpf_chayambuka               0.5        34.58          100     3.747        374.8        129.6
+  nvpf_chayambuka                 1        69.17        99.86     3.697        369.2        255.7
+  nvpf_chayambuka                 2        138.3         99.5     3.621        360.3        500.9
+  nvpf_chayambuka                 5        345.8        56.81     3.537        200.9         1223
+  nvpf_chayambuka            (a4) 0.1C に対する割合 100.0、100.0、99.9、99.7、99.3、56.7 %
+  ncm811_conforto_pc            0.1           20        190.1     3.753        713.3         75.1
+  ncm811_conforto_pc            0.2           40          173     3.694        639.3        147.8
+  ncm811_conforto_pc            0.5          100        127.8     3.569        456.2        356.9
+  ncm811_conforto_pc              1          200        85.32     3.428        292.5        685.6
+  ncm811_conforto_pc              2          400        51.54     3.204        165.2         1282
+  ncm811_conforto_pc              5         1000        12.36     2.825         34.9         2825
+  ncm811_conforto_pc         (a4) 0.1C に対する割合 100.0、91.0、67.2、44.9、27.1、6.5 %
+  ncm811_conforto_sc            0.1           20        196.8     3.764        740.7         75.3
+  ncm811_conforto_sc            0.2           40        185.5     3.711        688.4        148.4
+  ncm811_conforto_sc            0.5          100        152.5     3.584        546.5        358.4
+  ncm811_conforto_sc              1          200          111     3.435        381.5          687
+  ncm811_conforto_sc              2          400        70.53     3.202        225.9         1281
+  ncm811_conforto_sc              5         1000         15.3     2.811           43         2811
+  ncm811_conforto_sc         (a4) 0.1C に対する割合 100.0、94.3、77.5、56.4、35.8、7.8 %
+  al_graphite_appiah            0.1           12        107.2     1.843        197.6         22.1
+  al_graphite_appiah            0.2           24        107.2     1.840        197.2         44.2
+  al_graphite_appiah            0.5           60        107.1     1.831        196.2        109.9
+  al_graphite_appiah              1          120        107.1     1.818        194.6        218.1
+  al_graphite_appiah              2          240        106.9     1.794        191.8        430.6
+  al_graphite_appiah              5          600        105.8     1.742        184.2         1045
+  al_graphite_appiah         (a4) 0.1C に対する割合 100.0、100.0、100.0、99.9、99.7、98.7 %
+  dual_ptma_innocenti           0.1         11.1        98.04     3.622          355         40.2
+  dual_ptma_innocenti           0.2         22.2        97.96     3.620        354.7         80.4
+  dual_ptma_innocenti           0.5         55.5        97.73     3.617        353.5        200.8
+  dual_ptma_innocenti             1          111        97.35     3.612        351.6        400.9
+  dual_ptma_innocenti             2          222        96.58     3.602        347.9        799.6
+  dual_ptma_innocenti             5          555        94.32     3.571        336.8         1982
+  dual_ptma_innocenti        (a4) 0.1C に対する割合 100.0、99.9、99.7、99.3、98.5、96.2 %
+  lco_tianqi                    0.1        13.69        130.8     3.974        519.7         54.4
+  lco_tianqi                    0.2        27.38        130.7     3.973        519.3        108.8
+  lco_tianqi                    0.5        68.45        130.5     3.972        518.2        271.9
+  lco_tianqi                      1        136.9        130.1     3.969        516.3        543.4
+  lco_tianqi                      2        273.8        129.3     3.964        512.5         1085
+  lco_tianqi                      5        684.5          127     3.948        501.3         2702
+  lco_tianqi                 (a4) 0.1C に対する割合 100.0、99.9、99.8、99.5、98.9、97.1 %
+
+図 (b) 論文どおりの電池の比較（電極の面積あたり）
+  電池                              C    電流 mA/cm2   容量 mAh/cm2     平均電圧V   エネ mWh/cm2    電力 mW/cm2
+  nmc811_okane                  0.1       0.4869        4.924     3.695        18.19        1.799
+  nmc811_okane                  0.2       0.9737        4.906     3.670           18        3.573
+  nmc811_okane                  0.5        2.434         4.86     3.601         17.5        8.765
+  nmc811_okane                    1        4.869        4.793     3.499        16.77        17.04
+  nmc811_okane                    2        9.737        4.608     3.301        15.21        32.14
+  nmc811_okane                    5        24.34       0.4176     3.302        1.379        80.38
+  nvpf_chayambuka               0.1        0.083        1.082     3.577        3.871       0.2969
+  nvpf_chayambuka               0.2        0.166        1.047     3.536          3.7       0.5869
+  nvpf_chayambuka               0.5        0.415       0.9738     3.478        3.387        1.444
+  nvpf_chayambuka                 1         0.83       0.8935     3.428        3.063        2.845
+  nvpf_chayambuka                 2         1.66       0.7497     3.309        2.481        5.493
+  nvpf_chayambuka                 5         4.15       0.3381     3.231        1.092        13.41
+  ncm811_conforto_pc            0.1       0.2119        2.014     3.753        7.558       0.7952
+  ncm811_conforto_pc            0.2       0.4238        1.833     3.694        6.773        1.565
+  ncm811_conforto_pc            0.5         1.06        1.354     3.569        4.833        3.781
+  ncm811_conforto_pc              1        2.119       0.9039     3.428        3.099        7.264
+  ncm811_conforto_pc              2        4.238       0.5461     3.204         1.75        13.58
+  ncm811_conforto_pc              5        10.59        0.131     2.825       0.3701        29.93
+  ncm811_conforto_sc            0.1       0.2119        2.085     3.764        7.847       0.7977
+  ncm811_conforto_sc            0.2       0.4238        1.965     3.711        7.293        1.573
+  ncm811_conforto_sc            0.5         1.06        1.615     3.584         5.79        3.797
+  ncm811_conforto_sc              1        2.119        1.176     3.435        4.042        7.279
+  ncm811_conforto_sc              2        4.238       0.7473     3.202        2.393        13.57
+  ncm811_conforto_sc              5        10.59       0.1621     2.811       0.4556        29.78
+  al_graphite_appiah            0.1       0.0274       0.2446     1.843        0.451       0.0505
+  al_graphite_appiah            0.2       0.0548       0.2446     1.840       0.4502       0.1008
+  al_graphite_appiah            0.5        0.137       0.2446     1.831       0.4479       0.2508
+  al_graphite_appiah              1       0.2739       0.2444     1.818       0.4443       0.4979
+  al_graphite_appiah              2       0.5479        0.244     1.794       0.4377        0.983
+  al_graphite_appiah              5         1.37       0.2414     1.742       0.4205        2.385
+  dual_ptma_innocenti           0.1       0.0419         0.37     3.622         1.34       0.1517
+  dual_ptma_innocenti           0.2       0.0838       0.3697     3.620        1.339       0.3033
+  dual_ptma_innocenti           0.5       0.2095       0.3688     3.617        1.334       0.7577
+  dual_ptma_innocenti             1       0.4189       0.3674     3.612        1.327        1.513
+  dual_ptma_innocenti             2       0.8378       0.3645     3.602        1.313        3.018
+  dual_ptma_innocenti             5        2.095        0.356     3.571        1.271         7.48
+  lco_tianqi                    0.1        0.001     0.009543     3.974       0.0379        0.004
+  lco_tianqi                    0.2        0.002     0.009538     3.973       0.0379       0.0079
+  lco_tianqi                    0.5        0.005     0.009521     3.972       0.0378       0.0198
+  lco_tianqi                      1         0.01     0.009492     3.969       0.0377       0.0397
+  lco_tianqi                      2         0.02     0.009436     3.964       0.0374       0.0792
+  lco_tianqi                      5         0.05     0.009266     3.948       0.0366       0.1972
+
+欠けている計算: なし
+保存 scripts/logs/paper_figs/fig_cell_compare_a_v3-2.eps、.png
+保存 scripts/logs/paper_figs/fig_cell_compare_b_v3-2.eps、.png
+保存 scripts/logs/paper_figs/plot_cell_compare_v3-2.log

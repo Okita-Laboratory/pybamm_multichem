@@ -1,1 +1,15 @@
+cells_table_v1.py  pybamm_multichem 32.0.0
 
+AppiahAlGraphite         core        E2 S3 N2 F1 G1 T1 X0  X: R1 X0  K: K0  FITTED 0  NAME Appiah2023_AlGraphite
+BitencAlPQ               core        E2 S3 N2 F1 G1 T1 D1  X: D1 X0  K: K0  FITTED 3  NAME Bitenc2021_AlPQ
+ChayambukaNilugalNa      pybamm_dfn  E1 S1 N1 F1 G1 T1 X1  X: X0 X1  K: K0  FITTED 0  NAME Chayambuka2022_Nilugal2025_NaIon
+ChenAlGraphene           core        E2 S3 N2 F1 G1 T1 X0  X: X0  K: K0  FITTED 1  NAME Chen2017_AlGraphene
+ConfortoCompositeSSB     pybamm_dfn  E1 S1 N2 F1 G1 T1 X0  X: H1 H2 H3 X0  K: K0  FITTED 0  NAME Conforto2021_CompositeSSB
+InnocentiPTMA            core        E1 S2 N2 F1 G1 T1 X0  X: M1 X0  K: K0  FITTED 0  NAME Innocenti2023_PTMA
+PyBaMMLithiumIon         pybamm_dfn  E1 S1 N1 F1 G1 T1 X2  X: X0 X1 X2  K: K0 K1 K2  FITTED 0  NAME PyBaMM_LithiumIon
+ShiratoriSlime           pybamm_dfn  E1 S1 N1 F1 G1 T1 X0  X: X0  K: K0 K1  FITTED 1  NAME Shiratori2025_Slime
+TianQiThinFilmLCO        thinfilm    E3 S1 N2 F1 G2 T1 X0  X: L1 L2 X0  K: K0  FITTED 0  NAME TianQi2017_ThinFilmLCO
+ZhouAlAQ                 core        E2 S3 N2 F1 G1 T1 X0  X: X0  K: K0  FITTED 0  NAME Zhou2021_AlAQ
+
+保存 scripts/logs/paper_figs/cells_table_v1-1.tex
+保存 scripts/logs/paper_figs/cells_table_v1-1.log

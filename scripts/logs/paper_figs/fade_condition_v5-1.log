@@ -1,0 +1,44 @@
+fade_condition_v5.py
+共通の条件  25 度、充電 1C、放電 1C、定電圧なし、電圧の範囲は各論文のまま
+
+  A の行を fade_condition_v2-1.csv から  Li-ion NMC/graphite [4]      reported  0.00322 %/サイクル
+  A の行を fade_condition_v2-1.csv から  Li-ion NMC/graphite [4]      matched   0.00271 %/サイクル
+  A の行を fade_condition_v2-1.csv から  Na-ion NVPF/hard carbon [9]  reported  0.03552 %/サイクル
+  A の行を fade_condition_v2-1.csv から  Na-ion NVPF/hard carbon [9]  matched   0.07160 %/サイクル
+  A の行を fade_condition_v2-1.csv から  NCM811 + LPSCl [21]          reported  1.13529 %/サイクル
+  A の行を fade_condition_v2-1.csv から  NCM811 + LPSCl [21]          matched   0.03537 %/サイクル
+
+  電池                            分類 条件          減り [%/cyc]       サイクル    1 サイクルの容量
+  Li-ion NMC/graphite [4]        A reported       0.00322        500     4.814 Ah
+  Li-ion NMC/graphite [4]        A matched        0.00271        500     4.463 Ah
+  Na-ion NVPF/hard carbon [9]    A reported       0.03552       1500     0.002 Ah
+  Na-ion NVPF/hard carbon [9]    A matched        0.07160       1500     0.002 Ah
+  NCM811 + LPSCl [21]            A reported       1.13529         40   177.281 mAh/g
+  NCM811 + LPSCl [21]            A matched        0.03537         40    31.401 mAh/g
+  PTMA dual-ion [25]             B reported       0.02055        890    91.697 mAh/g
+  LiCoO2 thin film [28]          B reported       0.00857         20   162.200 mAh/g
+  Al-organic PQ monomer [33]     B reported       3.84092         50   176.240 mAh/g
+  Al-graphite [29]               C reported       0.00009       5953    80.071 mAh/g
+  Al-organic pPQ polymer [33]    C reported       0.01524        499   168.280 mAh/g
+  Al-organic AQ [34]             C reported       0.05766        199   214.839 mAh/g
+  Al-graphene [36]               C reported       0.00003     250000   121.047 mAh/g
+  3D-SLISE LCO/LTO [30]          C reported       0.02978        398   156.286 mAh/g
+  SSB SC + PI coat [32]          C reported       0.04477        400   118.700 mAh/g
+
+  Li-ion NMC/graphite [4]       減り 0.00322 -> 0.00271 %/サイクル（0.84 倍）、1 サイクルの容量 4.814 -> 4.463 Ah（0.93 倍）
+  Na-ion NVPF/hard carbon [9]   減り 0.03552 -> 0.07160 %/サイクル（2.02 倍）、1 サイクルの容量 0.002 -> 0.002 Ah（1.00 倍）
+  NCM811 + LPSCl [21]           減り 1.13529 -> 0.03537 %/サイクル（0.03 倍）、1 サイクルの容量 177.281 -> 31.401 mAh/g（0.18 倍）
+
+  B（式に条件が入っていない）と C（式が無い）は、共通の条件に移せない。
+    PTMA dual-ion [25]           B  fade_compare（M1 に温度も C レートも入っていない）
+    LiCoO2 thin film [28]        B  fade_compare（L1、L2 に温度も C レートも入っていない（深さと相転移だけ））
+    Al-organic PQ monomer [33]   B  fade_compare（D1 に温度も C レートも入っていない）
+    Al-graphite [29]             C  fade_compare（上限のみ）
+    Al-organic pPQ polymer [33]  C  fade_compare（読み取りのみ）
+    Al-organic AQ [34]           C  fade_compare（読み取りのみ）
+    Al-graphene [36]             C  fade_compare（文献の値のみ）
+    3D-SLISE LCO/LTO [30]        C  fade_compare（読み取りのみ）
+    SSB SC + PI coat [32]        C  fade_compare（文献の値のみ）
+保存 scripts/logs/paper_figs/fade_condition_v5-1.csv
+保存 scripts/logs/paper_figs/fig_fade_condition_v5-1.eps、.png
+保存 scripts/logs/paper_figs/fade_condition_v5-1.log

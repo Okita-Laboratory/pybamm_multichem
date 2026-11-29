@@ -1,0 +1,20 @@
+plot_full_cells_v1.py
+計算 scripts/logs/full_cells
+
+  (a) Li-ion: NMC811 | graphite, LG M50 (OKane2022)
+     0.1C  容量 4.9237 mAh/cm2（0.1C の 100.0 %）  終わりの電圧 2.500 V  cell_nmc811_okane_full_0p1C_v3-1.csv
+     0.2C  容量 4.9061 mAh/cm2（0.1C の 99.6 %）  終わりの電圧 2.500 V  cell_nmc811_okane_full_0p2C_v3-1.csv
+     0.5C  容量 4.8602 mAh/cm2（0.1C の 98.7 %）  終わりの電圧 2.500 V  cell_nmc811_okane_full_0p5C_v3-1.csv
+       1C  容量 4.7926 mAh/cm2（0.1C の 97.3 %）  終わりの電圧 2.500 V  cell_nmc811_okane_full_1C_v3-1.csv
+       2C  容量 4.6076 mAh/cm2（0.1C の 93.6 %）  終わりの電圧 2.500 V  cell_nmc811_okane_full_2C_v3-1.csv
+       5C  容量 0.4177 mAh/cm2（0.1C の 8.5 %）  終わりの電圧 2.500 V  cell_nmc811_okane_full_5C_v3-1.csv
+  (b) Na-ion: NVPF | hard carbon (Chayambuka2022)
+     0.1C  容量 1.0822 mAh/cm2（0.1C の 100.0 %）  終わりの電圧 2.000 V  cell_nvpf_chayambuka_full_0p1C_v3-1.csv
+     0.2C  容量 1.0465 mAh/cm2（0.1C の 96.7 %）  終わりの電圧 2.000 V  cell_nvpf_chayambuka_full_0p2C_v3-1.csv
+     0.5C  容量 0.9738 mAh/cm2（0.1C の 90.0 %）  終わりの電圧 2.000 V  cell_nvpf_chayambuka_full_0p5C_v3-1.csv
+       1C  容量 0.8934 mAh/cm2（0.1C の 82.6 %）  終わりの電圧 2.000 V  cell_nvpf_chayambuka_full_1C_v3-1.csv
+       2C  容量 0.7496 mAh/cm2（0.1C の 69.3 %）  終わりの電圧 2.000 V  cell_nvpf_chayambuka_full_2C_v3-1.csv
+       5C  容量 0.3381 mAh/cm2（0.1C の 31.2 %）  終わりの電圧 2.000 V  cell_nvpf_chayambuka_full_5C_v3-1.csv
+
+保存 scripts/logs/paper_figs/fig_full_cells_v1-1.eps、.png
+保存 scripts/logs/paper_figs/plot_full_cells_v1-1.log

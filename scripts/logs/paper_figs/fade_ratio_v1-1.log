@@ -1,0 +1,7 @@
+fade_ratio_v1.py  入力 scripts/logs/paper_figs/fade_compare_v18-1.csv
+
+(1) 本文の容量どうしの幅  8.1 倍（Li-ion NMC/graphite [4] 0.00322 から Na-ion NVPF/hard carbon [9] 0.02599 %/サイクル）
+(2) 全固体の活物質の減り 0.7062 は、容量の最も速い Na-ion NVPF/hard carbon [9] の 27.2 倍
+(3) 量を混ぜた幅（旧版の要旨の出し方）  220 倍（Li-ion NMC/graphite [4] から NCM811 + LPSCl [21]）
+(4) 付録を含めた容量どうしの幅（上限だけの電池を外す、10 本）  1.11e+05 倍（Al-graphene [36] 3.47e-05 から Al-organic PQ monomer [33] 3.84 %/サイクル）
+保存 scripts/logs/paper_figs/fade_ratio_v1-1.log

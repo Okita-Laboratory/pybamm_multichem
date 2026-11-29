@@ -1,0 +1,33 @@
+slots_table_v1.py  pybamm_multichem 28.0.0
+
+口 E  載せる E1、E2、E3
+    core        E1、E2
+    thinfilm    E3
+    pybamm_dfn  E1
+口 S  載せる S1、S2、S3
+    core        S1、S2、S3
+    thinfilm    S1
+    pybamm_dfn  S1
+口 N  載せる N1、N2
+    core        N2
+    thinfilm    N2
+    pybamm_dfn  N1、N2
+口 F  載せる F1、F2
+    core        F1、F2
+    thinfilm    F1
+    pybamm_dfn  F1
+口 G  載せる G1、G2
+    core        G1
+    thinfilm    G2
+    pybamm_dfn  G1
+口 T  載せる T1  どの土台も書いていないので載せない T2、T3
+    core        T1
+    thinfilm    T1
+    pybamm_dfn  T1
+口 X  載せる X0、X1、X2、M1、L1、L2、H1、H2、H3、D1、R1
+    core        D1、M1、R1、X0
+    thinfilm    L1、L2、X0
+    pybamm_dfn  H1、H2、H3、X0、X1、X2
+
+保存 scripts/logs/paper_figs/slots_table_v1-1.tex
+保存 scripts/logs/paper_figs/slots_table_v1-1.log

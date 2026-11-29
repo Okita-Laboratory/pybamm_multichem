@@ -1,0 +1,77 @@
+fade_compare_v15.py
+入力 data/ptma_fade_v1-1.csv、data/jang2003_fig5_fade_v1-1.csv、data/wang2017_fig2c_v1-1.csv、data/wang2017_fig2d_v1-1.csv、data/conforto2021_fig6_active_mass_v1.csv、runs/sei_do_mohtat2020_solvent_solvent_diffusivity_spme_c0p5d1_cv_T25_v6-1.csv、runs/na_nilugal_sd_cvC20_negpybamm_ichayambuka_v2-1.csv、runs/na_nilugal_sd_cvC50_negpybamm_ichayambuka_v2-1.csv、runs/na_nilugal_sd_cvC100_negpybamm_ichayambuka_v2-1.csv
+
+  電池                         本数         最小         中央         最大    N80(中央)          量  式と合わせ方
+                                     %/cyc      %/cyc      %/cyc     cycles
+  PTMA dual-ion [25]         17   1.51e-02   2.05e-02   4.16e-02       1086   capacity  M1: constant fraction per cycle（1 cell）
+  LiCoO2 thin film [28]       7   5.09e-03   8.57e-03   4.50e-02       2605   capacity  L1 + phase transition (L2)（1-2 points）
+  Al-graphite [29]            2   8.46e-05   9.45e-05   1.04e-04     236034 capacity (upper bound)  upper bound only（none）
+  NCM811 + LPSCl [21]         4   1.86e-01   7.06e-01   1.19e+00         31 active mass  H1 (interface) / H2 (+ lattice)（1 point each）
+  Li-ion NMC/graphite [4]      5   6.23e-04   3.22e-03   1.22e-02       6938   capacity  SEI growth (literature)（paper (do(theta) range)）
+  Na-ion NVPF/hard carbon [9]      3   1.21e-02   2.60e-02   3.55e-02        858   capacity  SEI growth (literature)（paper (CV cutoff range)）
+  3D-SLISE LCO/LTO [30]       3   1.46e-02   2.98e-02   4.49e-02        749   capacity  none yet (measured only)（none）
+  SSB SC + PI coat [32]       2   4.48e-02   4.48e-02   5.16e-02        498   capacity  literature (no model)（none）
+  Al-organic AQ [34]          3   5.68e-02   5.77e-02   6.16e-02        387   capacity  none yet (measured only)（none）
+  Al-graphene [36]            2   2.94e-05   3.47e-05   3.47e-05     643823   capacity  literature (no model)（none）
+  Al-organic PQ monomer [33]      3   1.07e+00   3.84e+00   8.06e+00          6   capacity  D1: dissolution up to saturation（50 cycles (a, k)）
+  Al-organic pPQ polymer [33]      2   1.28e-02   1.52e-02   1.52e-02       1464   capacity  D1 with a = 0 (does not dissolve)（none）
+
+  電池                             1 サイクル       年あたり      年あたりの減り    80 % まで      実測の範囲        同じく
+                                   [時間]     [サイクル]          [%]        [年]     [サイクル]        [年]
+  PTMA dual-ion [25]                  2       4380        59.35       0.25        890      0.203
+  LiCoO2 thin film [28]             1.8       4867        34.09       0.54         20      0.004
+  Al-graphite [29]                 0.18      48667         4.50       4.85       5953      0.122
+  NCM811 + LPSCl [21]                20        438        95.51       0.07         40      0.091
+  Li-ion NMC/graphite [4]             3       2920         8.96       2.38        500      0.171
+  Na-ion NVPF/hard carbon [9]         2       4380        67.97       0.20       1500      0.342
+  3D-SLISE LCO/LTO [30]            0.67      13075        97.96       0.06        398      0.030
+  SSB SC + PI coat [32]               2       4380        85.93       0.11        400      0.091
+  Al-organic AQ [34]              4.304       2035        69.08       0.19        199      0.098
+  Al-graphene [36]              0.00242    3619835        71.48       0.18     250000      0.069
+  Al-organic PQ monomer [33]      2.711       3231       100.00       0.00         50      0.015
+  Al-organic pPQ polymer [33]     2.589       3384        40.30       0.43        499      0.147
+
+  リチウムイオンの内わけ  SEI 溶媒の拡散係数 x 0.1  0.00062 %/サイクル（N80 35789）
+  リチウムイオンの内わけ  SEI 溶媒の拡散係数 x 0.3  0.00144 %/サイクル（N80 15474）
+  リチウムイオンの内わけ  SEI 溶媒の拡散係数 x 1  0.00322 %/サイクル（N80 6938）
+  リチウムイオンの内わけ  SEI 溶媒の拡散係数 x 3  0.00621 %/サイクル（N80 3595）
+  リチウムイオンの内わけ  SEI 溶媒の拡散係数 x 10  0.01216 %/サイクル（N80 1834）
+  ナトリウムイオンの内わけ  na_nilugal_sd_cvC20_negpybamm_ichayambuka_v2-1.csv  放電で 0.03552 %/サイクル（N80 628）、在庫で 0.00382（N80 5847）
+  ナトリウムイオンの内わけ  na_nilugal_sd_cvC50_negpybamm_ichayambuka_v2-1.csv  放電で 0.02599 %/サイクル（N80 858）、在庫で 0.00552（N80 4041）
+  ナトリウムイオンの内わけ  na_nilugal_sd_cvC100_negpybamm_ichayambuka_v2-1.csv  放電で 0.01207 %/サイクル（N80 1848）、在庫で 0.00931（N80 2398）
+  スライム電池の内わけ  全体 0.0146、最大の後 0.0298、最後の 100 サイクル 0.0449 %/サイクル
+  全固体（対策あり [32]）の内わけ  4.3 V 83.6 % / 400 サイクル -> 0.0448、4.5 V 90.2 % / 200 サイクル -> 0.0516 %/サイクル
+  全固体の内わけ  PC 4.25V_0.1C  1.195 %/サイクル（N80 19）
+  全固体の内わけ  PC 4.5V_0.3C  1.168 %/サイクル（N80 19）
+  全固体の内わけ  SC 4.25V_0.1C  0.186 %/サイクル（N80 120）
+  全固体の内わけ  SC 4.5V_0.3C  0.244 %/サイクル（N80 91）
+
+  電池                                   容量        80 % まで          実測の範囲
+                                  [mAh/g]         [Ah/g]         [Ah/g]
+  PTMA dual-ion [25]                 91.7          99.57          81.61
+  LiCoO2 thin film [28]             162.2         422.55           3.24
+  Al-graphite [29]                   80.1       18899.60         476.68
+  NCM811 + LPSCl [21]               167.5           5.27           6.70
+  Li-ion NMC/graphite [4]           150.0        1040.74          75.00
+  Na-ion NVPF/hard carbon [9]       100.0          85.84         150.00
+  3D-SLISE LCO/LTO [30]             156.3         117.10          62.28
+  SSB SC + PI coat [32]             118.7          59.15          47.48
+  Al-organic AQ [34]                214.8          83.12          42.79
+  Al-graphene [36]                  121.0       77932.82       30261.72
+  Al-organic PQ monomer [33]        176.2           1.00           8.81
+  Al-organic pPQ polymer [33]       168.3         246.33          83.97
+
+  アントラキノン [34] の内わけ  全体 0.0577、5 サイクル目から 0.0616、最後の 100 サイクル 0.0568 %/サイクル（本文の 2 つの数字だけからは 0.0560）
+  グラフェン [36] の内わけ  全体（25 万サイクルで 91.7 %）0.000035、10 万から 25 万サイクル 0.000029 %/サイクル
+
+  全固体の対策を入れた文献の値（モデルは組んでいない）
+    SC + LiNbO3 coat, 10 MPa, LTO anode, Doerrer 2021   96.3 % /   50 サイクル -> 0.0754 %/サイクル（N80 296）
+    PC + LiNbO3 coat, LTO anode, Doerrer 2021   92.4 % /   50 サイクル -> 0.1580 %/サイクル（N80 141）
+    SC, no coat, 4.3 V [32]              33.2 % /  400 サイクル -> 0.2753 %/サイクル（N80 81）
+
+市販のリチウムイオンの目安  80 % まで 1000 から 3000 サイクル = 0.0074 から 0.0223 %/サイクル（図の灰色の帯）
+
+減りの幅は 110820 倍（Al-graphene [36] の 3.47e-05 から Al-organic PQ monomer [33] の 3.84e+00 %/サイクル）である。
+保存 scripts/logs/paper_figs/fade_compare_v15-1.csv
+保存 scripts/logs/paper_figs/fig_fade_compare_v15-1.eps、.png
+保存 scripts/logs/paper_figs/fade_compare_v15-1.log

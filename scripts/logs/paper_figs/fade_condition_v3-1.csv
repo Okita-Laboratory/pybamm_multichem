@@ -1,0 +1,16 @@
+system,cls,tag,fade,n,q_first,q_last,q_unit,src
+Li-ion NMC/graphite [4],A,reported,0.003216075673329044,500.0,4.813508480217846,4.7368755718850455,Ah,sei_do_mohtat2020_solvent_solvent_diffusivity_spme_c0p5d1_cv_T25_v6-1.csv
+Li-ion NMC/graphite [4],A,matched,0.002714068553300031,500.0,4.463300104883597,4.403259404232984,Ah,sei_do_mohtat2020_solvent_solvent_diffusivity_spme_c1d1_nocv_T25_v6-1.csv
+Na-ion NVPF/hard carbon [9],A,reported,0.03551743237583116,1500.0,0.0022688960780401527,0.0013321477930952202,Ah,na_nilugal_sd_cvC20_negpybamm_ichayambuka_v2-1.csv
+Na-ion NVPF/hard carbon [9],A,matched,0.07159790780674191,1500.0,0.0022688960780401527,0.0007754252962770083,Ah,na_nilugal_sd_nocv_negpybamm_ichayambuka_v2-1.csv
+NCM811 + LPSCl [21],A,reported,1.1352894574589711,40.0,177.28050000000002,177.28050000000002,mAh/g,ssb_composite_pc_lowV_interface_k0.00688_n1.1_c40_v3-1.csv、ssb_composite_sc_lowV_interface_k0.00688_n1.1_c40_v3-1.csv
+NCM811 + LPSCl [21],A,matched,0.03537256735202665,40.0,31.40065,31.40065,mAh/g,ssb_composite_pc_match1C_interface_k0.00688_n1.1_c40_v3-1.csv、ssb_composite_sc_match1C_interface_k0.00688_n1.1_c40_v3-1.csv
+PTMA dual-ion [25],B,reported,0.0205478,890.0,91.6974,91.6974,mAh/g,fade_compare（M1 に温度も C レートも入っていない）
+LiCoO2 thin film [28],B,reported,0.00856526,20.0,162.2,162.2,mAh/g,fade_compare（L1、L2 に温度も C レートも入っていない（深さと相転移だけ））
+Al-organic PQ monomer [33],B,reported,3.840922904499844,50.0,176.24,176.24,mAh/g,fade_compare（D1 に温度も C レートも入っていない）
+Al-graphite [29],C,reported,9.453853984857282e-05,5953.16,80.0714,80.0714,mAh/g,fade_compare（上限のみ）
+Al-organic pPQ polymer [33],C,reported,0.015243079906845924,499.0,168.28,168.28,mAh/g,fade_compare（読み取りのみ）
+Al-organic AQ [34],C,reported,0.05765892848611509,199.185,214.839,214.839,mAh/g,fade_compare（読み取りのみ）
+Al-graphene [36],C,reported,3.4659116687763e-05,250000.0,121.04689203925845,121.04689203925845,mAh/g,fade_compare（文献の値のみ）
+3D-SLISE LCO/LTO [30],C,reported,0.029776360701738724,398.486,156.286,156.286,mAh/g,fade_compare（読み取りのみ）
+SSB SC + PI coat [32],C,reported,0.04477164098267705,400.0,118.7,118.7,mAh/g,fade_compare（文献の値のみ）
