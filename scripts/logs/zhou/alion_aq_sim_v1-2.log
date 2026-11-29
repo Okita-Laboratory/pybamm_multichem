@@ -1,0 +1,12 @@
+alion_aq_sim_v1.py  2026-11-28 01:56:29  PyBaMM 26.6.2.0  pybamm_multichem 17.0.0
+引数 --rho-mix 2.2 --out-dir scripts/logs/zhou
+電池 Zhou2021_AlAQ  七つ組 E2 / S3 / N2 / F1 / G1 / T1 / X0
+合剤の固相の密度 2.20 g/cm3、正極の厚さ 106 um（密度は [Z] に無い）
+
+      mA/g        C     容量 [mAh/g]     平均 [V]     実測 [mAh/g]
+        20    0.078          256.9      1.083            229
+       100    0.389          253.1      1.006            211
+       200    0.778           30.8      1.077            190
+       500    1.946           11.7      1.146            166
+保存 scripts/logs/zhou/alion_aq_sim_v1-2.csv
+保存 scripts/logs/zhou/alion_aq_sim_v1-2.log
