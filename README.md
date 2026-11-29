@@ -2,8 +2,8 @@
 
 A package on top of PyBaMM that computes the discharge and degradation
 of diverse batteries with a core of conservation laws and seven
-replaceable slots. A battery is called by passing only "the choice of
-the seven slots (the seven-slot spec)" and "a parameter set". The
+replaceable slots.  A battery is called by passing only "the choice of
+the seven slots (the seven-slot spec)" and "a parameter set".  The
 degradation law is also chosen, as the closure of slot X.
 
 The equations and values of the earlier scripts (cellcore_v1 to v5,
@@ -53,10 +53,8 @@ A seven-slot spec that cannot be assembled stops when the Cell is
 created (pm.Abort). It stops in the following two cases.  The package
 does not run with a substitute closure or substitute values.
 
-- The backend does not implement that closure (for example, asking
-  thinfilm for E1)
-- The parameter set does not have the values for that closure (for
-  example, asking the aluminium set for E1)
+- The backend does not implement that closure (for example, asking thinfilm for E1)
+- The parameter set does not have the values for that closure (for example, asking the aluminium set for E1)
 
 ## The seven slots
 
@@ -108,6 +106,49 @@ sum z_i sigma_i = 1 is not satisfied, it stops.
 | BitencAlPQ | core | E2 S3 N2 F1 G1 T1 D1 | X0 D1 | Bitenc et al. 2021 |
 | ShiratoriSlime | pybamm_dfn | E1 S1 N1 F1 G1 T1 X0 | X0 | Shiratori et al. 2025 |
 
+### References of the parameter sets
+
+InnocentiPTMA
+- A. Innocenti, I. Álvarez Moisés, J.-F. Gohy, S. Passerini, A modified Doyle-Fuller-Newman model enables the macroscale physical simulation of dual-ion batteries, J. Power Sources 580 (2023) 233429. https://doi.org/10.1016/j.jpowsour.2023.233429
+- [dataset] A. Innocenti, I. Álvarez Moisés, J.-F. Gohy, S. Passerini, A Modified Doyle-Fuller-Newman Model Enables the Macroscale Physical Simulation of Dual-ion Batteries - Dataset and Software, Zenodo, 2024. https://doi.org/10.5281/zenodo.13768998
+
+AppiahAlGraphite
+- W.A. Appiah, M.P. Stockham, J.M. Garcia Lastra, Towards understanding the variation of electrode design parameters on the electrochemical performance of aluminum graphite batteries: An experimental and simulation study, Batteries Supercaps 6 (2023) e202300258. https://doi.org/10.1002/batt.202300258
+- H. Huang, Z. Yang, Z. Chen, X. Wang, Z. Lv, X. Lu, F. Qiu, M. Cai, H. Du, Y. Wang, Exploring new strategies for improved aluminium-ion batteries through dual-anion modeling, Appl. Energy 401 (2025) 126768. https://doi.org/10.1016/j.apenergy.2025.126768
+
+TianQiThinFilmLCO
+- H.-K. Tian, Y. Qi, Simulation of the effect of contact area loss in all-solid-state Li-ion batteries, J. Electrochem. Soc. 164 (2017) E3512-E3521. https://doi.org/10.1149/2.0481711jes
+- Y.-I. Jang, N.J. Dudney, D.A. Blom, L.F. Allard, Electrochemical and electron microscopic characterization of thin-film LiCoO2 cathodes under high-voltage cycling conditions, J. Power Sources 119-121 (2003) 295-299. https://doi.org/10.1016/S0378-7753(03)00160-5
+
+ConfortoCompositeSSB
+- G. Conforto, R. Ruess, D. Schröder, E. Trevisanello, R. Fantin, F.H. Richter, J. Janek, Quantification of the impact of chemo-mechanical degradation on the performance and cycling stability of NCM-based cathodes in solid-state Li-ion batteries, J. Electrochem. Soc. 168 (2021) 070546. https://doi.org/10.1149/1945-7111/ac13d2
+- K. Taghikhani, W. Huber, P.J. Weddle, M. Asle Zaeem, J.R. Berger, R.J. Kee, Modeling coupled electro-chemo-mechanical phenomena within all-solid-state battery composite cathodes, J. Mech. Phys. Solids 198 (2025) 106060. https://doi.org/10.1016/j.jmps.2025.106060
+- J.-M. Lim, T. Hwang, D. Kim, M.-S. Park, K. Cho, M. Cho, Intrinsic origins of crack generation in Ni-rich LiNi0.8Co0.1Mn0.1O2 layered oxide cathode material, Sci. Rep. 7 (2017) 39669. https://doi.org/10.1038/srep39669
+
+ChayambukaNilugalNa
+- K. Chayambuka, M. Jiang, G. Mulder, D.L. Danilov, P.H.L. Notten, Physics-based modeling of sodium-ion batteries part I: Experimental parameter determination, Electrochim. Acta 404 (2022) 139726. https://doi.org/10.1016/j.electacta.2021.139726
+- K. Chayambuka, G. Mulder, D.L. Danilov, P.H.L. Notten, Physics-based modeling of sodium-ion batteries part II. Model and validation, Electrochim. Acta 404 (2022) 139764. https://doi.org/10.1016/j.electacta.2021.139764
+- M.L. Nilugal, V. Ramadesigan, Physics-based modelling and analysis of various ageing mechanisms in sodium-ion batteries, J. Power Sources 641 (2025) 236836. https://doi.org/10.1016/j.jpowsour.2025.236836
+
+PyBaMMLithiumIon (the code uses the parameter sets OKane2022 and Mohtat2020 bundled with PyBaMM)
+- V. Sulzer, S.G. Marquis, R. Timms, M. Robinson, S.J. Chapman, Python Battery Mathematical Modelling (PyBaMM), J. Open Res. Softw. 9 (2021) 14. https://doi.org/10.5334/jors.309
+- OKane2022. S.E.J. O'Kane, W. Ai, G. Madabattula, D. Alonso-Alvarez, R. Timms, V. Sulzer, J.S. Edge, B. Wu, G.J. Offer, M. Marinescu, Lithium-ion battery degradation: how to model it, Phys. Chem. Chem. Phys. 24 (2022) 7909-7922. https://doi.org/10.1039/D2CP00417H
+- OKane2022 (values of the LG M50 cell). C.-H. Chen, F. Brosa Planella, K. O'Regan, D. Gastol, W.D. Widanage, E. Kendrick, Development of experimental techniques for parameterization of multi-scale lithium-ion battery models, J. Electrochem. Soc. 167 (2020) 080534. https://doi.org/10.1149/1945-7111/ab9050
+- Mohtat2020. P. Mohtat, S. Lee, V. Sulzer, J.B. Siegel, A.G. Stefanopoulou, Differential expansion and voltage model for Li-ion batteries at practical charging rates, J. Electrochem. Soc. 167 (2020) 110561.
+
+ChenAlGraphene
+- H. Chen, H. Xu, S. Wang, T. Huang, J. Xi, S. Cai, F. Guo, Z. Xu, W. Gao, C. Gao, Ultrafast all-climate aluminum-graphene battery with quarter-million cycle life, Sci. Adv. 3 (2017) eaao7233. https://doi.org/10.1126/sciadv.aao7233
+
+ZhouAlAQ
+- L. Zhou, Z. Zhang, L. Cui, F. Xiong, Q. An, Z. Zhou, X.-F. Yu, P.K. Chu, K. Zhang, High-capacity and small-polarization aluminum organic batteries based on sustainable quinone-based cathodes with Al3+ insertion, Cell Rep. Phys. Sci. 2 (2021) 100354. https://doi.org/10.1016/j.xcrp.2021.100354
+
+BitencAlPQ
+- J. Bitenc, U. Košir, A. Vizintin, N. Lindahl, A. Krajnc, K. Pirnat, I. Jerman, R. Dominko, Electrochemical mechanism of Al metal-organic battery based on phenanthrenequinone, Energy Mater. Adv. 2021 (2021) 9793209. https://doi.org/10.34133/2021/9793209
+
+ShiratoriSlime
+- Y. Shiratori, K. Watanabe, K. Saito, R. Sato, Y. Okuno, S. Yasui, Borate-water-based 3D-slime interface quasi-solid electrolytes for Li-ion batteries, Adv. Mater. 37 (2025) 2505649. https://doi.org/10.1002/adma.202505649
+
+
 This table can be written out from the code with
 scripts/paper_figs/cells_table_v1.py (v32).  The full usage is in the
 user's manual pybamm_multichem_manual_v3.tex (v33).
@@ -135,14 +176,16 @@ are also in data/.
 | H1, H2, H3 | fade_composite | Solve one cycle at a time and reduce the active-material fraction in between (H3 takes gc_factor) | ssb_composite_v3 |
 | X0, X1, X2 | cycle_pybamm | Run the PyBaMM protocol and return a summary per cycle | na_sei_nilugal_v2, sei_intervention_v8 |
 
-To use only the formulas, use `pm.degradation.laws` (m1_factor, contact_gamma, fit_lco, composite_loss).
-The bisection that determines the coefficients of H1 and H2 is `pm.degradation.calibrate_composite`.
+To use only the formulas, use `pm.degradation.laws` (m1_factor,
+contact_gamma, fit_lco, composite_loss).  The bisection that
+determines the coefficients of H1 and H2 is
+`pm.degradation.calibrate_composite`.
 
 ## Folders
 
 ```
-pybamm_multichem/
-  README.md, pyproject.toml
+pybamm_multichem_v1/
+  README.md, VERSIONS.md, pyproject.toml
   src/pybamm_multichem/
     slots.py          List of the seven slots and their closures
     reactions.py      Contents of slot S (stoichiometric coefficients)
@@ -269,7 +312,8 @@ python3 scripts/rate_table_v2.py --logs scripts/logs/cell_compare_v3-1_0p1C_5C.l
 python3 scripts/fig_rate_capability_v1.py --table runs_rate/rate_table_v2-1.csv --out-dir runs_rate
 ```
 
-The results are in the v7 section of VERSIONS.md and in scripts/logs/rate/.
+The results are in the v7 section of VERSIONS.md and in
+scripts/logs/rate/.
 
 ## Degradation of the aluminium-ion battery (R1 of slot X, v7)
 
@@ -282,7 +326,8 @@ python3 scripts/alion_fade_sim_v1.py --mass-mg-cm2 4.0 --out-dir runs_al
 python3 scripts/alion_fade_sim_v1.py --cell b --fractions 1.0 0.9 0.8 0.7 --out-dir runs_al
 ```
 
-The results are in the v7 section of VERSIONS.md and in scripts/logs/al/.
+The results are in the v7 section of VERSIONS.md and in
+scripts/logs/al/.
 
 ## All-solid-state battery with a coating (H3 of slot X, v9)
 
@@ -353,3 +398,8 @@ Figure 1 is stored in the PDF as vector lines, not as a pixel image,
 so the digitization extracts the lines directly.  The parameter set is
 cells/bitenc2021_al_pq.py, and slot X is the new D1 (dissolution).
 The results are in the v16 section of VERSIONS.md.
+
+Reference if you use this software:
+- Tsuyoshi Okita, A simulator for the discharge and degradation of
+  diverse batteries built from a conservation-law core and replaceable
+  slots, preprint, 2026.
