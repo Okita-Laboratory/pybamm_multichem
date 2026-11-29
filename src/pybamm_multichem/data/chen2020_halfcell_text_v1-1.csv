@@ -1,0 +1,2 @@
+electrode,c_rate,window_V_vs_Li,capacity_mAh_cm2,source
+positive (NMC811),0.05,2.5-4.2,4.5,"Chen 2020 text, Electrochemical properties and parameterization"

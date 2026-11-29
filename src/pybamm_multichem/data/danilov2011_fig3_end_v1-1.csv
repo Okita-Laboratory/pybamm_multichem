@@ -1,0 +1,7 @@
+c_rate,current_uA_cm2,capacity_at_3V_uAh_cm2,color_in_figure
+1.6,16,10.051,red
+3.2,32,9.954,blue
+6.4,64,9.869,yellow
+12.8,128,9.772,magenta
+25.6,256,9.578,cyan
+51.2,512,9.161,black
