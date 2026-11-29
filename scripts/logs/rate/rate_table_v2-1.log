@@ -1,0 +1,18 @@
+rate_table_v2.py
+入力 scripts/logs/cell_compare_v3-1_0p1C_5C.log scripts/logs/cell_compare_v3-1_0p2C_2C.log scripts/logs/cell_compare_v3-1_ptma_rates.log scripts/logs/cell_compare_v3-1_ptma_ends.log
+
+cell_compare_v3-1_0p1C_5C.log  PyBaMM 26.6.2.0  パッケージ 3.0.0  24 行
+cell_compare_v3-1_0p2C_2C.log  PyBaMM 26.6.2.0  パッケージ 5.0.0  48 行
+cell_compare_v3-1_ptma_rates.log  PyBaMM 26.6.2.0  パッケージ 6.0.0  8 行
+cell_compare_v3-1_ptma_ends.log  PyBaMM 26.6.2.0  パッケージ 7.0.0  4 行
+
+電池 7 種、レート 0.1、0.2、0.5、1、2、5
+
+半電池の容量 [mAh/g]（0.1C を 100 % としたときの残りを括弧に書く）
+  al_graphite_appiah     0.1C 107.16 (100 %)  0.2C 107.16 (100 %)  0.5C 107.14 (100 %)  1C 107.07 (100 %)  2C 106.87 (100 %)  5C 105.76 ( 99 %)
+  dual_ptma_innocenti    0.1C 102.74 (100 %)  0.2C 102.66 (100 %)  0.5C 102.41 (100 %)  1C 102.01 ( 99 %)  2C 101.21 ( 99 %)  5C  98.83 ( 96 %)
+  lco_tianqi             0.1C 130.78 (100 %)  0.2C 130.70 (100 %)  0.5C 130.47 (100 %)  1C 130.08 ( 99 %)  2C 129.30 ( 99 %)  5C 126.98 ( 97 %)
+  ncm811_conforto_pc     0.1C 190.08 (100 %)  0.2C 173.05 ( 91 %)  0.5C 127.81 ( 67 %)  1C  85.32 ( 45 %)  2C  51.54 ( 27 %)  5C  12.36 (  7 %)
+  ncm811_conforto_sc     0.1C 196.75 (100 %)  0.2C 185.49 ( 94 %)  0.5C 152.48 ( 77 %)  1C 111.05 ( 56 %)  2C  70.53 ( 36 %)  5C  15.30 (  8 %)
+  nmc811_okane           0.1C 256.27 (100 %)  0.2C 253.71 ( 99 %)  0.5C 246.04 ( 96 %)  1C 233.26 ( 91 %)  2C 207.81 ( 81 %)  5C 145.35 ( 57 %)
+  nvpf_chayambuka        0.1C 100.19 (100 %)  0.2C 100.16 (100 %)  0.5C 100.05 (100 %)  1C  99.86 (100 %)  2C  99.50 ( 99 %)  5C  56.81 ( 57 %)
