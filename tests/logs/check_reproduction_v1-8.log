@@ -1,0 +1,8 @@
+check_reproduction_v1.py  2026-10-14 03:33:22  PyBaMM 26.10.0.0  pybamm_multichem 1.0.0
+[core_v4]
+  al 5C  点 1401 / 1401、cellcore_v4 との電圧の差の最大 0.00e+00 V
+  ptma 0.2C  点 2850 / 2850、cellcore_v4 との電圧の差の最大 0.00e+00 V
+  （3 秒）
+
+まとめ（検査ごとの差の最大）
+  core_v4    0.00e+00
