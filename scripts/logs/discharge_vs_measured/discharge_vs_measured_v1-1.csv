@@ -1,1 +1,9 @@
-
+battery,condition,measured,simulator,unit,sim_over_meas,note,measured_source
+"Aluminium-ion graphite, cell c",0.5C,108.9,107.1,mAh/g,0.984,開回路電位に使った曲線,digitize_appiah_fig3_v1-1.csv
+"Aluminium-ion graphite, cell c",1C,108.4,107.1,mAh/g,0.988,,digitize_appiah_fig3_v1-1.csv
+"Aluminium-ion graphite, cell c",3C,105.7,106.6,mAh/g,1.008,,digitize_appiah_fig3_v1-1.csv
+"Aluminium-ion graphite, cell c",5C,99.75,105.8,mAh/g,1.060,,digitize_appiah_fig3_v1-1.csv
+Dual-ion PTMA,0.2C,98.41,102.6,mAh/g,1.043,,AI_42_1_2_EL 0.2C (exp).txt
+Dual-ion PTMA,5C,94.7,98.52,mAh/g,1.040,,AI_42_1_2_EL 5C (exp).txt
+All-solid-state NCM811 PC,"0.1C, 4.25 V, cycle 1",152,171.5,mAh/g,1.128,,conforto2021_fig5d_capacity_v1.csv
+All-solid-state NCM811 SC,"0.1C, 4.25 V, cycle 1",183,183.1,mAh/g,1.001,,conforto2021_fig5d_capacity_v1.csv

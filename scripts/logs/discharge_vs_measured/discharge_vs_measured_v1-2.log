@@ -1,0 +1,14 @@
+discharge_vs_measured_v1.py  2026-11-29 02:55:01  PyBaMM 26.6.2.0  pybamm_multichem 33.0.0
+Aluminium-ion graphite, cell c     0.5C                   実測   108.93  シミュレータ   107.14 mAh/g  比 0.984  開回路電位に使った曲線  （digitize_appiah_fig3_v1-1.csv）
+Aluminium-ion graphite, cell c     1C                     実測   108.41  シミュレータ   107.07 mAh/g  比 0.988    （digitize_appiah_fig3_v1-1.csv）
+Aluminium-ion graphite, cell c     3C                     実測   105.70  シミュレータ   106.59 mAh/g  比 1.008    （digitize_appiah_fig3_v1-1.csv）
+Aluminium-ion graphite, cell c     5C                     実測    99.75  シミュレータ   105.76 mAh/g  比 1.060    （digitize_appiah_fig3_v1-1.csv）
+Dual-ion PTMA                      0.2C                   実測    98.41  シミュレータ   102.64 mAh/g  比 1.043    （AI_42_1_2_EL 0.2C (exp).txt）
+Dual-ion PTMA                      5C                     実測    94.70  シミュレータ    98.52 mAh/g  比 1.040    （AI_42_1_2_EL 5C (exp).txt）
+All-solid-state NCM811 PC          0.1C, 4.25 V, cycle 1  実測   151.97  シミュレータ   171.48 mAh/g  比 1.128    （conforto2021_fig5d_capacity_v1.csv）
+All-solid-state NCM811 SC          0.1C, 4.25 V, cycle 1  実測   182.97  シミュレータ   183.08 mAh/g  比 1.001    （conforto2021_fig5d_capacity_v1.csv）
+Lithium-ion NMC811 half cell       C/20, 4.2 to 2.5 V vs Li 実測     4.50  シミュレータ     5.94 mAh/cm2  比 1.319    （Chen 2020 本文（4.5 mAh/cm2））
+Aluminium-ion graphite, cell c  容量維持率 5C/0.5C  実測 91.6 %  シミュレータ 98.7 %
+Dual-ion PTMA  容量維持率 5C/0.2C  実測 96.2 %  シミュレータ 96.0 %
+比べた 8 点（開回路電位に使った点を除く）の |比 - 1| の中央値 0.042、最大 0.319
+保存 discharge_vs_measured_v1-2.csv

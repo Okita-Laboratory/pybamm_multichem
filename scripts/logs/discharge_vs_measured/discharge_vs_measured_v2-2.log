@@ -1,0 +1,55 @@
+discharge_vs_measured_v2.py  2026-11-29 03:36:19  PyBaMM 26.6.2.0  pybamm_multichem 34.0.0
+引数 --out-dir scripts/logs/discharge_vs_measured
+appiah  613 秒
+innocenti2023  30 秒
+conforto  2 秒
+danilov  6 秒
+chayambuka  3 秒
+chen  1 秒
+innocenti2024  120 秒
+reproduction Aluminium-ion graphite             cell a, 0.5C                     実測   94.197  シミュレータ  107.132 mAh/g   比 1.137  
+reproduction Aluminium-ion graphite             cell a, 1C                       実測   92.517  シミュレータ  107.047 mAh/g   比 1.157  
+reproduction Aluminium-ion graphite             cell a, 3C                       実測   89.544  シミュレータ  106.096 mAh/g   比 1.185  
+reproduction Aluminium-ion graphite             cell a, 5C                       実測   85.538  シミュレータ  105.500 mAh/g   比 1.233  
+reproduction Aluminium-ion graphite             cell b, 0.5C                     実測   79.391  シミュレータ  107.141 mAh/g   比 1.350  
+reproduction Aluminium-ion graphite             cell b, 1C                       実測   79.014  シミュレータ  107.090 mAh/g   比 1.355  
+reproduction Aluminium-ion graphite             cell b, 3C                       実測   78.583  シミュレータ  106.809 mAh/g   比 1.359  
+reproduction Aluminium-ion graphite             cell b, 5C                       実測   78.044  シミュレータ  106.441 mAh/g   比 1.364  
+reproduction Aluminium-ion graphite             cell c, 0.5C                     実測  108.931  シミュレータ  107.136 mAh/g   比 0.984  開回路電位に使った曲線（比べない）
+reproduction Aluminium-ion graphite             cell c, 1C                       実測  108.414  シミュレータ  107.066 mAh/g   比 0.988  
+reproduction Aluminium-ion graphite             cell c, 3C                       実測  105.700  シミュレータ  106.593 mAh/g   比 1.008  
+reproduction Aluminium-ion graphite             cell c, 5C                       実測   99.754  シミュレータ  105.762 mAh/g   比 1.060  
+reproduction Aluminium-ion graphite             cell d, 0.5C                     実測   90.255  シミュレータ  107.102 mAh/g   比 1.187  
+reproduction Aluminium-ion graphite             cell d, 1C                       実測   88.123  シミュレータ  106.911 mAh/g   比 1.213  
+reproduction Aluminium-ion graphite             cell d, 3C                       実測   82.242  シミュレータ   84.422 mAh/g   比 1.027  
+reproduction Aluminium-ion graphite             cell d, 5C                       実測   73.842  シミュレータ   50.385 mAh/g   比 0.682  
+reproduction Dual-ion PTMA                      0.2C                             実測   98.406  シミュレータ   97.941 mAh/g   比 0.995  
+reproduction Dual-ion PTMA                      5C                               実測   94.696  シミュレータ   93.827 mAh/g   比 0.991  
+reproduction All-solid-state NCM811 PC          0.1C, 4.25 V, cycle 1            実測  151.970  シミュレータ  171.485 mAh/g   比 1.128  
+reproduction All-solid-state NCM811 SC          0.1C, 4.25 V, cycle 1            実測  182.970  シミュレータ  183.076 mAh/g   比 1.001  
+reproduction Thin-film all-solid-state LiCoO2   1.6C                             実測   10.051  シミュレータ    9.679 uAh/cm2 比 0.963  
+reproduction Thin-film all-solid-state LiCoO2   3.2C                             実測    9.954  シミュレータ    9.592 uAh/cm2 比 0.964  
+reproduction Thin-film all-solid-state LiCoO2   6.4C                             実測    9.869  シミュレータ    9.415 uAh/cm2 比 0.954  
+reproduction Thin-film all-solid-state LiCoO2   12.8C                            実測    9.772  シミュレータ    9.060 uAh/cm2 比 0.927  
+reproduction Thin-film all-solid-state LiCoO2   25.6C                            実測    9.578  シミュレータ    8.363 uAh/cm2 比 0.873  
+reproduction Thin-film all-solid-state LiCoO2   51.2C                            実測    9.161  シミュレータ    6.962 uAh/cm2 比 0.760  
+reproduction Sodium-ion NVPF/HC full cell       0.5 A/m2 (0.05C)                 実測    2.810  シミュレータ    2.818 mAh     比 1.003  充電は C/20 と置いた
+reproduction Sodium-ion NVPF/HC full cell       24 A/m2 (3C)                     実測    0.940  シミュレータ    1.608 mAh     比 1.711  充電は C/20 と置いた
+validation   Lithium-ion NMC811 half cell       C/20, 2.5 to 4.2 V vs Li         実測    4.500  シミュレータ    5.938 mAh/cm2 比 1.319  値の組は全電池の放電時間に合わせたもの
+validation   Dual-ion PTMA (other cells)        AI_20_2_1, 4.11 mg/cm2, 1C       実測   97.999  シミュレータ   97.246 mAh/g   比 0.992  サイクル 39
+validation   Dual-ion PTMA (other cells)        AI_20_1_3, 4.03 mg/cm2, 1C       実測   97.227  シミュレータ   97.247 mAh/g   比 1.000  サイクル 39
+validation   Dual-ion PTMA (other cells)        AI_23_B_1_16, 4.76 mg/cm2, 1C    実測   11.401  シミュレータ   97.241 mAh/g   比 8.529  サイクル 39、実測が壊れた電池（比べない）
+validation   Dual-ion PTMA (other cells)        AI_29_C_1_1, 9.65 mg/cm2, 1C     実測   90.184  シミュレータ   97.187 mAh/g   比 1.078  サイクル 39
+validation   Dual-ion PTMA (other cells)        AI_29_C_1_2, 9.39 mg/cm2, 1C     実測   87.940  シミュレータ   97.191 mAh/g   比 1.105  サイクル 39
+validation   Dual-ion PTMA (other cells)        AI_40_C_1_6, 8.65 mg/cm2, 0.9C   実測   95.504  シミュレータ   97.294 mAh/g   比 1.019  サイクル 63
+validation   Dual-ion PTMA (other cells)        AI_40_C_1_7, 8.34 mg/cm2, 0.9C   実測   95.505  シミュレータ   97.297 mAh/g   比 1.019  サイクル 63
+validation   Dual-ion PTMA (other cells)        AI_40_C_1_11, 9.10 mg/cm2, 1C    実測    6.835  シミュレータ   97.196 mAh/g   比 14.220  サイクル 39、実測が壊れた電池（比べない）
+reproduction  All-solid-state NCM811 PC  1 点  比の中央値 1.128  範囲 1.128 から 1.128
+reproduction  All-solid-state NCM811 SC  1 点  比の中央値 1.001  範囲 1.001 から 1.001
+reproduction  Aluminium-ion graphite  15 点  比の中央値 1.185  範囲 0.682 から 1.364
+reproduction  Dual-ion PTMA  2 点  比の中央値 0.993  範囲 0.991 から 0.995
+reproduction  Sodium-ion NVPF/HC full cell  2 点  比の中央値 1.357  範囲 1.003 から 1.711
+reproduction  Thin-film all-solid-state LiCoO2  6 点  比の中央値 0.941  範囲 0.760 から 0.964
+validation  Dual-ion PTMA (other cells)  6 点  比の中央値 1.019  範囲 0.992 から 1.105
+validation  Lithium-ion NMC811 half cell  1 点  比の中央値 1.319  範囲 1.319 から 1.319
+保存 discharge_vs_measured_v2-2.csv

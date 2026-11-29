@@ -1,0 +1,38 @@
+group,battery,condition,measured,simulator,unit,sim_over_meas,note,measured_source
+reproduction,Aluminium-ion graphite,"cell a, 0.5C",94.2,107.1,mAh/g,1.137,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell a, 1C",92.52,107,mAh/g,1.157,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell a, 3C",89.54,106.1,mAh/g,1.185,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell a, 5C",85.54,105.5,mAh/g,1.233,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell b, 0.5C",79.39,107.1,mAh/g,1.350,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell b, 1C",79.01,107.1,mAh/g,1.355,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell b, 3C",78.58,106.8,mAh/g,1.359,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell b, 5C",78.04,106.4,mAh/g,1.364,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell c, 0.5C",108.9,107.1,mAh/g,0.984,開回路電位に使った曲線（比べない）,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell c, 1C",108.4,107.1,mAh/g,0.988,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell c, 3C",105.7,106.6,mAh/g,1.008,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell c, 5C",99.75,105.8,mAh/g,1.060,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell d, 0.5C",90.26,107.1,mAh/g,1.187,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell d, 1C",88.12,106.9,mAh/g,1.213,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell d, 3C",82.24,84.42,mAh/g,1.027,,Appiah 2023 Fig. 3
+reproduction,Aluminium-ion graphite,"cell d, 5C",73.84,50.39,mAh/g,0.682,,Appiah 2023 Fig. 3
+reproduction,Dual-ion PTMA,0.2C,98.41,97.94,mAh/g,0.995,,Innocenti 2023 dataset
+reproduction,Dual-ion PTMA,5C,94.7,93.83,mAh/g,0.991,,Innocenti 2023 dataset
+reproduction,All-solid-state NCM811 PC,"0.1C, 4.25 V, cycle 1",152,171.5,mAh/g,1.128,,Conforto 2021 Fig. 5d
+reproduction,All-solid-state NCM811 SC,"0.1C, 4.25 V, cycle 1",183,183.1,mAh/g,1.001,,Conforto 2021 Fig. 5d
+reproduction,Thin-film all-solid-state LiCoO2,1.6C,10.05,9.679,uAh/cm2,0.963,,Danilov 2011 Fig. 3
+reproduction,Thin-film all-solid-state LiCoO2,3.2C,9.954,9.592,uAh/cm2,0.964,,Danilov 2011 Fig. 3
+reproduction,Thin-film all-solid-state LiCoO2,6.4C,9.869,9.415,uAh/cm2,0.954,,Danilov 2011 Fig. 3
+reproduction,Thin-film all-solid-state LiCoO2,12.8C,9.772,9.06,uAh/cm2,0.927,,Danilov 2011 Fig. 3
+reproduction,Thin-film all-solid-state LiCoO2,25.6C,9.578,8.363,uAh/cm2,0.873,,Danilov 2011 Fig. 3
+reproduction,Thin-film all-solid-state LiCoO2,51.2C,9.161,6.962,uAh/cm2,0.760,,Danilov 2011 Fig. 3
+reproduction,Sodium-ion NVPF/HC full cell,0.5 A/m2 (0.05C),2.81,2.818,mAh,1.003,充電は C/20 と置いた,Chayambuka 2022a text
+reproduction,Sodium-ion NVPF/HC full cell,24 A/m2 (3C),0.94,1.608,mAh,1.711,充電は C/20 と置いた,Chayambuka 2022a text
+validation,Lithium-ion NMC811 half cell,"C/20, 2.5 to 4.2 V vs Li",4.5,5.938,mAh/cm2,1.319,値の組は全電池の放電時間に合わせたもの,Chen 2020 text
+validation,Dual-ion PTMA (other cells),"AI_20_2_1, 4.11 mg/cm2, 1C",98,97.25,mAh/g,0.992,サイクル 39,Innocenti 2024 dataset
+validation,Dual-ion PTMA (other cells),"AI_20_1_3, 4.03 mg/cm2, 1C",97.23,97.25,mAh/g,1.000,サイクル 39,Innocenti 2024 dataset
+validation,Dual-ion PTMA (other cells),"AI_23_B_1_16, 4.76 mg/cm2, 1C",11.4,97.24,mAh/g,8.529,サイクル 39、実測が壊れた電池（比べない）,Innocenti 2024 dataset
+validation,Dual-ion PTMA (other cells),"AI_29_C_1_1, 9.65 mg/cm2, 1C",90.18,97.19,mAh/g,1.078,サイクル 39,Innocenti 2024 dataset
+validation,Dual-ion PTMA (other cells),"AI_29_C_1_2, 9.39 mg/cm2, 1C",87.94,97.19,mAh/g,1.105,サイクル 39,Innocenti 2024 dataset
+validation,Dual-ion PTMA (other cells),"AI_40_C_1_6, 8.65 mg/cm2, 0.9C",95.5,97.29,mAh/g,1.019,サイクル 63,Innocenti 2024 dataset
+validation,Dual-ion PTMA (other cells),"AI_40_C_1_7, 8.34 mg/cm2, 0.9C",95.5,97.3,mAh/g,1.019,サイクル 63,Innocenti 2024 dataset
+validation,Dual-ion PTMA (other cells),"AI_40_C_1_11, 9.10 mg/cm2, 1C",6.835,97.2,mAh/g,14.220,サイクル 39、実測が壊れた電池（比べない）,Innocenti 2024 dataset
